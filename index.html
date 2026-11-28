@@ -202,8 +202,6 @@
     <div class="topbar">
       <a class="brand" href="./"><span>SYNTHUX</span> RESIDENCY 2026</a>
       <div class="nav-actions">
-        <button id="btn-article" class="btn active" onclick="loadDoc('article.md', false)">Article Showcase</button>
-        <button id="btn-master" class="btn" onclick="loadDoc('master-overview.md', true)">Master Overview &amp; Audit</button>
         <a class="btn" href="https://flash.daisy.audio/" target="_blank" rel="noopener">Daisy Web Flasher ↗</a>
         <a class="btn" href="https://github.com/Synthux-Academy/residency-2026" target="_blank" rel="noopener">GitHub Repo ↗</a>
       </div>
@@ -231,7 +229,7 @@
         }
       });
 
-      // Convert standalone YouTube URLs in paragraphs or list items into responsive embeds
+      // Convert standalone YouTube URLs in paragraphs into responsive embeds
       container.querySelectorAll('p').forEach(p => {
         const text = p.textContent.trim();
         const ytId = extractYouTubeId(text);
@@ -244,29 +242,20 @@
       });
     }
 
-    async function loadDoc(file, isWide) {
+    async function loadArticle() {
       const main = document.getElementById('content');
-      document.getElementById('btn-article').classList.toggle('active', file === 'article.md');
-      document.getElementById('btn-master').classList.toggle('active', file === 'master-overview.md');
-      main.classList.toggle('wide', Boolean(isWide));
-
       try {
-        const res = await fetch(`./${file}`);
+        const res = await fetch('./article.md');
         if (!res.ok) throw new Error(`HTTP ${res.status}`);
         const md = await res.text();
         main.innerHTML = marked.parse(md);
         enhanceRenderedContent(main);
       } catch (err) {
-        main.innerHTML = `<p>Could not load <code>${file}</code>: ${err.message}</p>`;
+        main.innerHTML = `<p>Could not load <code>article.md</code>: ${err.message}</p>`;
       }
     }
 
-    const params = new URLSearchParams(window.location.search);
-    if (params.get('view') === 'master') {
-      loadDoc('master-overview.md', true);
-    } else {
-      loadDoc('article.md', false);
-    }
+    loadArticle();
   </script>
 </body>
 </html>
