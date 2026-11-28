@@ -20,10 +20,10 @@
 
 | Instrument | Creator | Upstream GitHub / Website (Latest Versions) | Archived Snapshot Folder | License |
 | :--- | :--- | :--- | :--- | :---: |
-| **Clessidra** | Francesco Di Maggio | [GitHub](https://github.com/francesco-di-maggio/clessidra) · [Latest Releases](https://github.com/francesco-di-maggio/clessidra/releases) · [Website & Live Demo](https://francescodimaggio.nl/clessidra/) | [`clessidra/`](./clessidra/) | MIT |
+| **Clessidra** | Francesco Di Maggio | [GitHub](https://github.com/francesco-di-maggio/clessidra) · [Latest Releases](https://github.com/francesco-di-maggio/clessidra/releases) · [Website & Live Playable Demo](https://francescodimaggio.nl/clessidra/) | [`clessidra/`](./clessidra/) | MIT |
 | **TouchBends** | Vincent Maurer | [GitHub](https://github.com/vincentltm/TouchBends/) · [Latest Releases](https://github.com/vincentltm/TouchBends/releases) | [`touchbends/`](./touchbends/) | MIT |
 | **Lapses** | Ben Hoang | [GitHub](https://github.com/Oran2009/lapses) | [`lapses/`](./lapses/) | *Unspecified* |
-| **Nuut** | Daniela Bevilacqua (Elaviolet) | [GitHub](https://github.com/elaviolet/nuut) · [Latest Releases](https://github.com/elaviolet/nuut/releases) · [Web Interface](https://ametistawaves.com/nuut) | [`nuut/`](./nuut/) | MIT *(+LGPL DaisySP)* |
+| **Nuut** | Daniela Bevilacqua (Elaviolet) | [GitHub](https://github.com/elaviolet/nuut) · [Latest Releases](https://github.com/elaviolet/nuut/releases) · [Website & Live Playable Demo](https://ametistawaves.com/nuut) | [`nuut/`](./nuut/) | MIT *(+LGPL DaisySP)* |
 | **Glór na Sí: Voice of the Mound** | Joe Holland (SquareWave Studio) | *(Hosted in this repository)* | [`glor-na-si/`](./glor-na-si/) | *Unspecified* |
 | **TouchTape** | Mykyta Loginov | *(Hosted in this repository)* | [`touchtape/`](./touchtape/) | *Unspecified* |
 | **Ceres** | Chris Ades (Volt Arcana) | [GitHub](https://github.com/chrisades/Ceres) · [Latest Releases](https://github.com/chrisades/Ceres/releases) | [`ceres/`](./ceres/) | GPL-3.0 |

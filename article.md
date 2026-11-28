@@ -29,7 +29,7 @@ Inspired by the hourglass, it moves between the slow emptying of the glass and t
 
 - **Firmware:** [Direct Download (`clessidra.bin`)](https://github.com/francesco-di-maggio/clessidra/releases/latest/download/clessidra.bin) · [All Releases](https://github.com/francesco-di-maggio/clessidra/releases) · [GitHub](https://github.com/francesco-di-maggio/clessidra)
 - **Manual & Faceplate:** [Manual (PDF)](https://francescodimaggio.nl/clessidra/clessidra-manual.pdf) · [Faceplate](https://github.com/francesco-di-maggio/clessidra/blob/main/faceplate/clessidra-faceplate.png)
-- **Website:** [Live Playable Demo](https://francescodimaggio.nl/clessidra/) · [Feedback Form](https://francescodimaggio.nl/clessidra/feedback/)
+- **Website:** [Website & Live Playable Demo](https://francescodimaggio.nl/clessidra/) · [Feedback Form](https://francescodimaggio.nl/clessidra/feedback/)
 - **Discord:** [Discord Thread](https://discord.com/channels/802197755442626590/1572267883789033653)
 - **Video:** [Watch on YouTube](https://youtu.be/RqA2F2Bw7CE) · [YouTube Playlist](https://www.youtube.com/playlist?list=PLet_6OMIyPXI)
 
@@ -65,11 +65,11 @@ https://www.youtube.com/watch?v=dmhZW_1tfH4
 
 ## Nuut — Daniela Bevilacqua (Elaviolet)
 
-Experimental polyphonic generative synthesizer inspired by celestial harmony, planetary motion and astrological aspects.
+Experimental polyphonic generative synthesizer inspired by celestial harmony, planetary motion and astrological aspects. It also features a visual web extension—connected via MIDI or playable directly in the browser—to watch planetary motions and astrological aspects unfold in real time while playing.
 
 - **Firmware:** [Direct Download (`nuut.bin`)](https://github.com/elaviolet/nuut/releases/latest/download/nuut.bin) · [All Releases](https://github.com/elaviolet/nuut/releases) · [GitHub](https://github.com/elaviolet/nuut)
 - **Manual:** [Manual (PDF)](https://ametistawaves.com/nuut/Nuut-Manual-v0.2.pdf)
-- **Website:** [Interactive Web Interface (Web MIDI & Browser Synth)](https://ametistawaves.com/nuut)
+- **Website:** [Website & Live Playable Demo](https://ametistawaves.com/nuut)
 - **Video:** [Watch on YouTube](https://www.youtube.com/watch?v=MZNOIBfPbqk)
 
 https://www.youtube.com/watch?v=MZNOIBfPbqk

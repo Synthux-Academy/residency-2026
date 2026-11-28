@@ -15,7 +15,7 @@
 | **Clessidra** | Francesco Di Maggio | ✅ 65w / 4s | ✅ Public (GitHub Release) | ✅ | ✅ Public (PDF, PNG/SVG faceplate, Live Demo, Feedback) | ✅ | ✅ | **Ready** |
 | **TouchBends** | Vincent Maurer | ✅ 71w / 4s *(+18w beta note)* | ✅ Public (GitHub Release) | ✅ | ✅ Public (GitHub README manual, SVG faceplate, JPG layout) | ✅ | ❌ | Add Discord link |
 | **Lapses** | Ben Hoang | ⚠️ 16w / 1s *(too short)* | ✅ Public (GitHub `/raw/` link) | ✅ | ✅ Public (`manual.png` in creator repo + `lapses/lapses-manual.pdf` in this repo) | ✅ | ❌ | Expand description (≥2 sentences); add Discord link |
-| **Nuut** | Daniela Bevilacqua (Elaviolet) | ⚠️ 13w / 1s *(too short)* | ✅ Public (GitHub Release) | ✅ | ✅ Public ([PDF Manual](https://ametistawaves.com/nuut/Nuut-Manual-v0.2.pdf), [Web Interface](https://ametistawaves.com/nuut)) | ✅ | ❌ | Expand description (≥2 sentences); add Discord link |
+| **Nuut** | Daniela Bevilacqua (Elaviolet) | ✅ 40w / 2s | ✅ Public (GitHub Release) | ✅ | ✅ Public ([PDF Manual](https://ametistawaves.com/nuut/Nuut-Manual-v0.2.pdf), [Website & Live Playable Demo](https://ametistawaves.com/nuut)) | ✅ | ❌ | Add Discord link |
 | **Glór na Sí** | Joe Holland (SquareWave Studio) | ✅ 66w / 4s | ✅ Hosted in [`glor-na-si/`](./glor-na-si/) | ❌ | ✅ Hosted in [`glor-na-si/`](./glor-na-si/) (`Glor-na-Si-Quick-Manual.pdf` + 2 concept UI JPGs) | ✅ | ✅ | **Ready via this repo** (until creator makes a GitHub repo) |
 | **TouchTape** | Mykyta Loginov | ✅ 65w / 4s | ✅ Hosted in [`touchtape/`](./touchtape/) | ❌ | ✅ Hosted in [`touchtape/`](./touchtape/) (`touchtape_notion.md` + `image.png`) | ✅ | ✅ | **Ready via this repo** (until creator makes a GitHub repo) |
 | **Ceres** | Chris Ades (Volt Arcana) | ✅ 51w / 2s | ✅ Public (GitHub Release) | ✅ | ⚠️ GitHub README only (Faceplate coming soon) | ✅ | ❌ | Add Discord link |
@@ -95,7 +95,7 @@ Inspired by the hourglass, it moves between the slow emptying of the glass and t
 
 - [Manual (PDF)](https://francescodimaggio.nl/clessidra/clessidra-manual.pdf)
 - [Faceplate (PNG)](https://github.com/francesco-di-maggio/clessidra/blob/main/faceplate/clessidra-faceplate.png)
-- [Website with live playable demo](https://francescodimaggio.nl/clessidra/)
+- [Website & Live Playable Demo](https://francescodimaggio.nl/clessidra/)
 - [Feedback Form](https://francescodimaggio.nl/clessidra/feedback/)
 
 ### Video
@@ -267,7 +267,7 @@ A (weird) polyphonic drone synthesizer with a set of constraints that are meant 
 
 ### Description
 
-Experimental polyphonic generative synthesizer inspired by celestial harmony, planetary motion and astrological aspects.
+Experimental polyphonic generative synthesizer inspired by celestial harmony, planetary motion and astrological aspects. It also features a visual web extension—connected via MIDI or playable directly in the browser—to watch planetary motions and astrological aspects unfold in real time while playing.
 
 ### Firmware
 
@@ -278,7 +278,7 @@ Experimental polyphonic generative synthesizer inspired by celestial harmony, pl
 ### Manual / Faceplate / Website
 
 - [Manual (PDF)](https://ametistawaves.com/nuut/Nuut-Manual-v0.2.pdf)
-- [Web Interface](https://ametistawaves.com/nuut) — A visual extension, connected via MIDI, to watch planetary motions and astrological aspects unfold in real time while playing (or play directly in the browser)
+- [Website & Live Playable Demo](https://ametistawaves.com/nuut)
 
 ### Video
 
