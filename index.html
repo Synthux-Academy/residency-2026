@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Synthux Residency 2026 — Simple Touch Firmwares</title>
+  <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+  <style>
+    :root {
+      --bg: #0f1015;
+      --surface: #181a22;
+      --surface-border: #282c3a;
+      --text: #e9ecf2;
+      --muted: #9aa3b5;
+      --accent: #f0b429;
+      --accent-hover: #ffd166;
+      --link: #72b7ff;
+    }
+    * {
+      box-sizing: border-box;
+    }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      background: rgba(15, 16, 21, 0.92);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--surface-border);
+      padding: 0.75rem 1.25rem;
+    }
+    .topbar {
+      max-width: 920px;
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+    }
+    .brand {
+      font-weight: 700;
+      letter-spacing: 0.02em;
+      color: var(--text);
+      text-decoration: none;
+      font-size: 0.98rem;
+    }
+    .brand span {
+      color: var(--accent);
+    }
+    .nav-actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.5rem;
+    }
+    .btn {
+      appearance: none;
+      border: 1px solid var(--surface-border);
+      background: var(--surface);
+      color: var(--text);
+      padding: 0.4rem 0.8rem;
+      border-radius: 6px;
+      font-size: 0.85rem;
+      font-weight: 500;
+      cursor: pointer;
+      text-decoration: none;
+      transition: border-color 0.15s, background 0.15s;
+    }
+    .btn:hover {
+      border-color: var(--accent);
+    }
+    .btn.active {
+      background: var(--accent);
+      color: #111;
+      border-color: var(--accent);
+      font-weight: 600;
+    }
+    main {
+      max-width: 880px;
+      margin: 2rem auto 4rem;
+      padding: 0 1.25rem;
+    }
+    main.wide {
+      max-width: 1220px;
+    }
+    h1 {
+      font-size: 2.2rem;
+      line-height: 1.2;
+      margin-bottom: 1rem;
+      letter-spacing: -0.02em;
+    }
+    h2 {
+      font-size: 1.55rem;
+      margin-top: 2.5rem;
+      margin-bottom: 0.75rem;
+      color: var(--accent);
+      letter-spacing: -0.01em;
+    }
+    h3 {
+      font-size: 1.15rem;
+      margin-top: 1.5rem;
+      margin-bottom: 0.5rem;
+    }
+    a {
+      color: var(--link);
+      text-decoration: none;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+    hr {
+      border: 0;
+      border-top: 1px solid var(--surface-border);
+      margin: 2.5rem 0;
+    }
+    ul {
+      padding-left: 1.25rem;
+    }
+    li {
+      margin-bottom: 0.4rem;
+    }
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      background: rgba(255, 255, 255, 0.08);
+      padding: 0.15rem 0.38rem;
+      border-radius: 4px;
+      font-size: 0.88em;
+    }
+    blockquote {
+      margin: 1.25rem 0;
+      padding: 0.85rem 1.1rem;
+      background: var(--surface);
+      border-left: 3px solid var(--accent);
+      border-radius: 0 8px 8px 0;
+      color: var(--muted);
+    }
+    .video-embed {
+      position: relative;
+      padding-bottom: 56.25%;
+      height: 0;
+      overflow: hidden;
+      border-radius: 10px;
+      border: 1px solid var(--surface-border);
+      background: #000;
+      margin: 1.25rem 0 2rem;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
+    }
+    .video-embed iframe {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
+    .table-wrap {
+      overflow-x: auto;
+      margin: 1rem 0 2rem;
+      border: 1px solid var(--surface-border);
+      border-radius: 8px;
+      background: var(--surface);
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.88rem;
+    }
+    th, td {
+      padding: 0.6rem 0.8rem;
+      border-bottom: 1px solid var(--surface-border);
+      text-align: left;
+      vertical-align: top;
+    }
+    th {
+      background: rgba(255, 255, 255, 0.04);
+      font-weight: 600;
+      color: var(--accent);
+    }
+    details {
+      background: var(--surface);
+      border: 1px solid var(--surface-border);
+      border-radius: 8px;
+      padding: 0.75rem 1rem;
+      margin: 1rem 0;
+    }
+    summary {
+      cursor: pointer;
+      font-weight: 600;
+      color: var(--accent);
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="topbar">
+      <a class="brand" href="./"><span>SYNTHUX</span> RESIDENCY 2026</a>
+      <div class="nav-actions">
+        <button id="btn-article" class="btn active" onclick="loadDoc('article.md', false)">Article Showcase</button>
+        <button id="btn-master" class="btn" onclick="loadDoc('master-overview.md', true)">Master Overview &amp; Audit</button>
+        <a class="btn" href="https://flash.daisy.audio/" target="_blank" rel="noopener">Daisy Web Flasher ↗</a>
+        <a class="btn" href="https://github.com/Synthux-Academy/residency-2026" target="_blank" rel="noopener">GitHub Repo ↗</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="content">
+    <p>Loading firmware showcase…</p>
+  </main>
+
+  <script>
+    function extractYouTubeId(url) {
+      const m = url.trim().match(/^(?:https?:\/\/)?(?:www\.)?(?:youtube\.com\/watch\?v=|youtu\.be\/)([A-Za-z0-9_-]{11})(?:[&?].*)?$/);
+      return m ? m[1] : null;
+    }
+
+    function enhanceRenderedContent(container) {
+      // Wrap tables for horizontal scrolling
+      container.querySelectorAll('table').forEach(table => {
+        if (!table.parentElement.classList.contains('table-wrap')) {
+          const wrap = document.createElement('div');
+          wrap.className = 'table-wrap';
+          table.parentNode.insertBefore(wrap, table);
+          wrap.appendChild(table);
+        }
+      });
+
+      // Convert standalone YouTube URLs in paragraphs or list items into responsive embeds
+      container.querySelectorAll('p').forEach(p => {
+        const text = p.textContent.trim();
+        const ytId = extractYouTubeId(text);
+        if (ytId && p.children.length <= 1) {
+          const wrapper = document.createElement('div');
+          wrapper.className = 'video-embed';
+          wrapper.innerHTML = `<iframe src="https://www.youtube-nocookie.com/embed/${ytId}" title="YouTube video player" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen loading="lazy"></iframe>`;
+          p.replaceWith(wrapper);
+        }
+      });
+    }
+
+    async function loadDoc(file, isWide) {
+      const main = document.getElementById('content');
+      document.getElementById('btn-article').classList.toggle('active', file === 'article.md');
+      document.getElementById('btn-master').classList.toggle('active', file === 'master-overview.md');
+      main.classList.toggle('wide', Boolean(isWide));
+
+      try {
+        const res = await fetch(`./${file}`);
+        if (!res.ok) throw new Error(`HTTP ${res.status}`);
+        const md = await res.text();
+        main.innerHTML = marked.parse(md);
+        enhanceRenderedContent(main);
+      } catch (err) {
+        main.innerHTML = `<p>Could not load <code>${file}</code>: ${err.message}</p>`;
+      }
+    }
+
+    const params = new URLSearchParams(window.location.search);
+    if (params.get('view') === 'master') {
+      loadDoc('master-overview.md', true);
+    } else {
+      loadDoc('article.md', false);
+    }
+  </script>
+</body>
+</html>
