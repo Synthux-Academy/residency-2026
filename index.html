@@ -4,154 +4,369 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Synthux Residency 2026 — Simple Touch Firmwares</title>
+  <link rel="stylesheet" href="https://use.typekit.net/sya2lhc.css" />
   <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
   <style>
     :root {
-      --bg: #0f1015;
-      --surface: #181a22;
-      --surface-border: #282c3a;
-      --text: #e9ecf2;
-      --muted: #9aa3b5;
-      --accent: #f0b429;
-      --accent-hover: #ffd166;
-      --link: #72b7ff;
+      --bg: #000000;
+      --panel: #1a1a1a;
+      --panel-alt: #222222;
+      --border: #3b3b3b;
+      --text: #ffffff;
+      --muted: #999999;
+      --cream: #f0e0a8;
+      --dark-text: #1a1a1a;
+      --font-body: "altivo", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      --font-display: "fractul-variable", "altivo", -apple-system, BlinkMacSystemFont, sans-serif;
+      --font-mono: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
     }
+
     * {
       box-sizing: border-box;
     }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
     body {
       margin: 0;
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Helvetica, Arial, sans-serif;
-      background: var(--bg);
+      min-height: 100vh;
+      background-color: var(--bg);
       color: var(--text);
-      line-height: 1.65;
+      font-family: var(--font-body);
+      font-size: 16px;
+      font-weight: 400;
+      line-height: 1.55;
+      overflow-x: hidden;
     }
+
+    /* Top Navigation matching synthux.academy */
     header {
       position: sticky;
       top: 0;
-      z-index: 10;
-      background: rgba(15, 16, 21, 0.92);
-      backdrop-filter: blur(10px);
-      border-bottom: 1px solid var(--surface-border);
-      padding: 0.75rem 1.25rem;
+      z-index: 40;
+      background: rgba(0, 0, 0, 0.86);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid rgba(212, 216, 238, 0.18);
+      padding: 14px clamp(16px, 4vw, 40px);
     }
+
     .topbar {
-      max-width: 920px;
+      max-width: 1280px;
       margin: 0 auto;
       display: flex;
       flex-wrap: wrap;
       align-items: center;
       justify-content: space-between;
-      gap: 0.75rem;
+      gap: 16px;
     }
+
     .brand {
-      font-weight: 700;
-      letter-spacing: 0.02em;
+      display: inline-flex;
+      align-items: center;
+      gap: 14px;
       color: var(--text);
       text-decoration: none;
-      font-size: 0.98rem;
     }
-    .brand span {
-      color: var(--accent);
+
+    .brand svg {
+      height: 26px;
+      width: auto;
+      display: block;
     }
+
+    .brand-eyebrow {
+      font-size: 12px;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--cream);
+      border-left: 1px solid var(--border);
+      padding-left: 14px;
+    }
+
     .nav-actions {
       display: flex;
       flex-wrap: wrap;
       align-items: center;
-      gap: 0.5rem;
+      gap: 10px;
     }
-    .btn {
-      appearance: none;
-      border: 1px solid var(--surface-border);
-      background: var(--surface);
+
+    /* Buttons matching .firmware-module__downloadButton & .resourcesDescription a */
+    .btn-outline {
       color: var(--text);
-      padding: 0.4rem 0.8rem;
-      border-radius: 6px;
-      font-size: 0.85rem;
-      font-weight: 500;
       cursor: pointer;
+      background: transparent;
+      border: 1px solid var(--text);
+      border-radius: 6px;
+      padding: 7px 12px 8px;
+      font-family: inherit;
+      font-size: 12px;
+      font-weight: 500;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
       text-decoration: none;
-      transition: border-color 0.15s, background 0.15s;
+      transition: all 0.3s ease-in-out;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
     }
-    .btn:hover {
-      border-color: var(--accent);
-    }
-    .btn.active {
-      background: var(--accent);
-      color: #111;
-      border-color: var(--accent);
-      font-weight: 600;
-    }
-    main {
-      max-width: 880px;
-      margin: 2rem auto 4rem;
-      padding: 0 1.25rem;
-    }
-    main.wide {
-      max-width: 1220px;
-    }
-    h1 {
-      font-size: 2.2rem;
-      line-height: 1.2;
-      margin-bottom: 1rem;
-      letter-spacing: -0.02em;
-    }
-    h2 {
-      font-size: 1.55rem;
-      margin-top: 2.5rem;
-      margin-bottom: 0.75rem;
-      color: var(--accent);
-      letter-spacing: -0.01em;
-    }
-    h3 {
-      font-size: 1.15rem;
-      margin-top: 1.5rem;
-      margin-bottom: 0.5rem;
-    }
-    a {
-      color: var(--link);
+
+    .btn-outline:hover {
+      color: var(--dark-text);
+      background-color: var(--cream);
+      border-color: var(--cream);
       text-decoration: none;
     }
-    a:hover {
+
+    .btn-solid {
+      color: var(--dark-text);
+      cursor: pointer;
+      background-color: var(--text);
+      border: 1px solid var(--text);
+      border-radius: 6px;
+      padding: 7px 12px 8px;
+      font-family: inherit;
+      font-size: 12px;
+      font-weight: 500;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      text-decoration: none;
+      transition: all 0.3s ease-in-out;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .btn-solid:hover {
+      color: var(--dark-text);
+      background-color: var(--cream);
+      border-color: var(--cream);
+      text-decoration: none;
+    }
+
+    /* Page layout matching .firmware-module__page & .container */
+    .page-wrap {
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 28px clamp(16px, 4vw, 40px) 80px;
+    }
+
+    /* Cream info banner matching .firmware-module__banner */
+    .banner {
+      color: var(--dark-text);
+      background-color: var(--cream);
+      border-radius: 6px;
+      margin: 0 auto 20px;
+      padding: 14px 20px;
+      font-size: 14px;
+      line-height: 20px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .banner a {
+      color: var(--dark-text);
+      font-weight: 700;
       text-decoration: underline;
     }
+
+    /* Blocks matching .firmware-module__column */
+    .content-box {
+      background-color: var(--panel);
+      padding: 36px clamp(24px, 4vw, 52px);
+    }
+
+    .project-card {
+      background-color: var(--panel);
+      padding: 36px clamp(24px, 4vw, 52px);
+      margin-top: 2px;
+      border-top: 2px solid var(--bg);
+    }
+
+    .project-card:nth-of-type(even) {
+      background-color: var(--panel-alt);
+    }
+
+    /* Typography matching .firmware-module */
+    h1 {
+      margin: 4px 0 20px;
+      font-size: clamp(32px, 4vw, 44px);
+      font-weight: 700;
+      line-height: 1.15;
+      text-transform: uppercase;
+      letter-spacing: -0.01em;
+      border-bottom: 2px solid var(--border);
+      padding-bottom: 22px;
+    }
+
+    h2 {
+      margin: 0 0 16px;
+      font-size: clamp(26px, 3vw, 36px);
+      font-weight: 700;
+      line-height: 1.2;
+      color: var(--text);
+      border-bottom: 2px solid var(--border);
+      padding-bottom: 16px;
+    }
+
+    h3 {
+      font-size: 20px;
+      font-weight: 700;
+      margin: 24px 0 12px;
+    }
+
+    p {
+      margin: 0 0 16px;
+      max-width: 78ch;
+    }
+
+    a {
+      color: var(--cream);
+      text-decoration: none;
+      transition: all 0.25s ease-in-out;
+    }
+
+    a:hover {
+      color: var(--text);
+      text-decoration: underline;
+    }
+
     hr {
-      border: 0;
-      border-top: 1px solid var(--surface-border);
-      margin: 2.5rem 0;
+      border: none;
+      border-top: 2px solid var(--border);
+      margin: 28px 0;
     }
-    ul {
-      padding-left: 1.25rem;
-    }
-    li {
-      margin-bottom: 0.4rem;
-    }
+
     code {
-      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
-      background: rgba(255, 255, 255, 0.08);
-      padding: 0.15rem 0.38rem;
+      color: var(--cream);
+      background-color: var(--bg);
+      border: 1px solid var(--border);
       border-radius: 4px;
-      font-size: 0.88em;
+      padding: 2px 6px;
+      font-family: var(--font-mono);
+      font-size: 12px !important;
     }
-    blockquote {
-      margin: 1.25rem 0;
-      padding: 0.85rem 1.1rem;
-      background: var(--surface);
-      border-left: 3px solid var(--accent);
-      border-radius: 0 8px 8px 0;
+
+    /* Jump pill list matching .firmware-module__instrumentPill */
+    .pill-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin: 24px 0 8px;
+      padding: 0;
+      list-style: none;
+    }
+
+    .pill-list li {
+      margin: 0;
+    }
+
+    .pill-list a {
+      display: inline-block;
+      cursor: pointer;
+      color: var(--text);
+      background-color: var(--border);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 8px 18px;
+      font-size: 15px;
+      text-decoration: none;
+      transition: all 0.3s ease-in-out;
+    }
+
+    .pill-list a:hover {
+      color: var(--dark-text);
+      background-color: var(--cream);
+      border-color: var(--cream);
+      text-decoration: none;
+    }
+
+    /* Resource links list inside each project card */
+    .resource-list {
+      list-style: none;
+      padding: 0;
+      margin: 22px 0;
+      border-top: 2px solid var(--border);
+    }
+
+    .resource-list li {
+      border-bottom: 2px solid var(--border);
+      padding: 12px 0;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 10px;
+      font-size: 14px;
+    }
+
+    .resource-list li > strong:first-child {
+      text-transform: uppercase;
+      font-size: 12px;
+      letter-spacing: 0.05em;
       color: var(--muted);
+      width: 170px;
+      flex-shrink: 0;
     }
+
+    .resource-list li a {
+      color: var(--text);
+      background: transparent;
+      border: 1px solid var(--text);
+      border-radius: 6px;
+      padding: 6px 11px 7px;
+      font-size: 12px;
+      font-weight: 500;
+      text-decoration: none;
+      transition: all 0.3s ease-in-out;
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+    }
+
+    .resource-list li a:hover {
+      color: var(--dark-text);
+      background-color: var(--cream);
+      border-color: var(--cream);
+      text-decoration: none;
+    }
+
+    /* Highlight direct .bin download buttons */
+    .resource-list li a[href$=".bin"] {
+      color: var(--dark-text);
+      background-color: var(--text);
+      border-color: var(--text);
+      text-transform: uppercase;
+    }
+
+    .resource-list li a[href$=".bin"]:hover {
+      background-color: var(--cream);
+      border-color: var(--cream);
+    }
+
+    .resource-list li a code {
+      color: inherit;
+      background: transparent;
+      border: none;
+      padding: 0;
+      font-size: inherit !important;
+    }
+
+    /* Responsive 16:9 YouTube Embed */
     .video-embed {
       position: relative;
       padding-bottom: 56.25%;
       height: 0;
       overflow: hidden;
-      border-radius: 10px;
-      border: 1px solid var(--surface-border);
+      border-radius: 6px;
+      border: 1px solid var(--border);
       background: #000;
-      margin: 1.25rem 0 2rem;
-      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
+      margin: 24px 0 8px;
     }
+
     .video-embed iframe {
       position: absolute;
       top: 0;
@@ -160,77 +375,67 @@
       height: 100%;
       border: 0;
     }
-    .table-wrap {
-      overflow-x: auto;
-      margin: 1rem 0 2rem;
-      border: 1px solid var(--surface-border);
-      border-radius: 8px;
-      background: var(--surface);
-    }
-    table {
-      width: 100%;
-      border-collapse: collapse;
-      font-size: 0.88rem;
-    }
-    th, td {
-      padding: 0.6rem 0.8rem;
-      border-bottom: 1px solid var(--surface-border);
-      text-align: left;
-      vertical-align: top;
-    }
-    th {
-      background: rgba(255, 255, 255, 0.04);
-      font-weight: 600;
-      color: var(--accent);
-    }
-    details {
-      background: var(--surface);
-      border: 1px solid var(--surface-border);
-      border-radius: 8px;
-      padding: 0.75rem 1rem;
-      margin: 1rem 0;
-    }
-    summary {
-      cursor: pointer;
-      font-weight: 600;
-      color: var(--accent);
+
+    @media (max-width: 640px) {
+      .resource-list li > strong:first-child {
+        width: 100%;
+      }
     }
   </style>
 </head>
 <body>
   <header>
     <div class="topbar">
-      <a class="brand" href="./"><span>SYNTHUX</span> RESIDENCY 2026</a>
+      <a class="brand" href="https://www.synthux.academy/firmware" target="_blank" rel="noopener">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 293.98 80.46" aria-label="Synthux Academy">
+          <path fill="currentColor" d="M0,54.19l2.45-9.34c1.85.82,6.89,2.82,12.82,2.82,4.52,0,6.23-1.48,6.23-3.11,0-.89-.44-1.78-1.63-2.15-.96-.37-3.71-.59-6.89-1.04-4.6-.67-7.34-1.56-9.34-2.89C1.48,36.99.07,34.32.07,30.91c0-7.04,5.78-11.93,16.98-11.93,6.75,0,12.38,1.71,14.68,2.82l-2.52,9.04c-2.59-1.19-7.19-2.45-11.71-2.45-3.93,0-5.34,1.11-5.34,2.59,0,.74.37,1.41,1.41,1.71,1.04.44,3.85.74,6.75,1.19,3.63.52,6.45,1.19,8.6,2.3,2.97,1.7,4.67,4.45,4.67,8.23,0,7.04-5.49,12.68-17.42,12.68-7.26,0-13.86-1.85-16.16-2.89Z"></path>
+          <path fill="currentColor" d="M41.96,73.09l-.82-10.01c.15,0,2.22.59,4.3.59,2.74,0,4.37-.96,5.49-3.93l1.19-3.26v-.15h-2.37l-15.05-36.62h13.12l6.15,14.83c1.11,2.45,2.52,7.71,2.52,7.71h.22l8.08-22.54h13.05l-15.05,42.62c-2.82,8.15-7.04,11.49-15.57,11.49-1.93,0-4.6-.59-5.26-.74Z"></path>
+          <path fill="currentColor" d="M94.88,56.34h-12.45V19.72h9.04l2.52,5.63h.37c2.15-4.08,6.6-6.38,12.82-6.38,9.04,0,13.71,4.89,13.71,12.45v24.91h-12.38v-21.57c0-3.33-1.71-5.26-5.49-5.26s-6.52,2-8.15,4.3v22.54Z"></path>
+          <path fill="currentColor" d="M143.58,29.87v12.16c0,3.63,1.48,4.89,4.37,4.89,1.85,0,3.85-.52,4.6-.74l.89,9.34s-3.56,1.56-9.12,1.56c-8.82,0-13.12-4.74-13.12-12.82v-14.38h-5.71v-10.16h5.56l6.75-9.12h5.78v9.12h10.3v10.16h-10.3Z"></path>
+          <path fill="currentColor" d="M171.67,56.34h-12.45V0h12.45v18.68c0,2.59-.3,6.15-.3,6.15l.3.07c2.22-3.85,6.45-5.93,12.45-5.93,8.6,0,13.64,4.67,13.64,12.45v24.91h-12.45v-21.57c0-3.33-1.71-5.26-5.49-5.26s-6.52,2-8.15,4.3v22.54Z"></path>
+          <path fill="currentColor" d="M205.48,42.18v-22.46h12.38v19.79c0,4.45,1.7,7.04,5.86,7.04,3.26,0,5.93-1.48,7.86-4.3v-22.54h12.38v22.61c0,2.52.59,3.56,2.37,4.22l1.93.59-3.41,9.56s-1.56.37-2.97.37c-4.37-.52-7.93-2.59-9.41-6.75h-.15c-2.3,4.97-6.89,6.75-12.08,6.75-10.23,0-14.75-6.89-14.75-14.9Z"></path>
+          <path fill="currentColor" d="M263.29,37.73l-12.6-18.01h14.01l7.49,10.6h.15s1.63-2.59,2.37-3.78l4.82-6.82h13.71l-12.6,18.01,13.34,18.61h-14.38l-7.86-10.82h-.15s-1.33,2.22-2.22,3.48l-5.26,7.34h-14.16l13.34-18.61Z"></path>
+          <rect fill="currentColor" x="208.2" y="68.83" width="84.47" height="11.62"></rect>
+        </svg>
+        <span class="brand-eyebrow">Residency 2026</span>
+      </a>
       <div class="nav-actions">
-        <a class="btn" href="https://flash.daisy.audio/" target="_blank" rel="noopener">Daisy Web Flasher ↗</a>
-        <a class="btn" href="https://github.com/Synthux-Academy/residency-2026" target="_blank" rel="noopener">GitHub Repo ↗</a>
+        <a class="btn-solid" href="https://flash.daisy.audio/" target="_blank" rel="noopener">Daisy Web Flasher ↗</a>
+        <a class="btn-outline" href="https://www.synthux.academy/firmware" target="_blank" rel="noopener">Synthux Firmware ↗</a>
+        <a class="btn-outline" href="https://github.com/Synthux-Academy/residency-2026" target="_blank" rel="noopener">GitHub Repo ↗</a>
       </div>
     </div>
   </header>
 
-  <main id="content">
-    <p>Loading firmware showcase…</p>
-  </main>
+  <div class="page-wrap">
+    <div class="banner">
+      <span><strong>Simple Touch 2 Community Firmwares</strong> — Download a <code>.bin</code> file below and flash it directly in Chrome or Edge using the <a href="https://flash.daisy.audio/" target="_blank" rel="noopener">Daisy Web Programmer</a>.</span>
+    </div>
+
+    <main id="content">
+      <div class="content-box">
+        <p>Loading firmware showcase…</p>
+      </div>
+    </main>
+  </div>
 
   <script>
+    function slugify(text) {
+      return text
+        .toLowerCase()
+        .replace(/[^\w\s-]/g, '')
+        .trim()
+        .replace(/\s+/g, '-');
+    }
+
     function extractYouTubeId(url) {
       const m = url.trim().match(/^(?:https?:\/\/)?(?:www\.)?(?:youtube\.com\/watch\?v=|youtu\.be\/)([A-Za-z0-9_-]{11})(?:[&?].*)?$/);
       return m ? m[1] : null;
     }
 
-    function enhanceRenderedContent(container) {
-      // Wrap tables for horizontal scrolling
-      container.querySelectorAll('table').forEach(table => {
-        if (!table.parentElement.classList.contains('table-wrap')) {
-          const wrap = document.createElement('div');
-          wrap.className = 'table-wrap';
-          table.parentNode.insertBefore(wrap, table);
-          wrap.appendChild(table);
-        }
-      });
-
-      // Convert standalone YouTube URLs in paragraphs into responsive embeds
-      container.querySelectorAll('p').forEach(p => {
+    function buildFirmwareLayout(rawContainer) {
+      // Convert standalone YouTube URLs into responsive embeds first
+      rawContainer.querySelectorAll('p').forEach(p => {
         const text = p.textContent.trim();
         const ytId = extractYouTubeId(text);
         if (ytId && p.children.length <= 1) {
@@ -240,6 +445,48 @@
           p.replaceWith(wrapper);
         }
       });
+
+      // Group top intro vs each H2 project card (matching .firmware-module__column blocks)
+      const fragment = document.createDocumentFragment();
+      let currentBox = document.createElement('section');
+      currentBox.className = 'content-box';
+      fragment.appendChild(currentBox);
+
+      Array.from(rawContainer.childNodes).forEach(node => {
+        if (node.nodeType === 1 && node.tagName === 'HR') {
+          return; // Skip HRs since cards separate sections visually
+        }
+        if (node.nodeType === 1 && node.tagName === 'H2') {
+          node.id = slugify(node.textContent);
+          currentBox = document.createElement('section');
+          currentBox.className = 'project-card';
+          fragment.appendChild(currentBox);
+        }
+        if (node.nodeType === 1 && node.tagName === 'UL') {
+          if (currentBox.classList.contains('content-box')) {
+            node.className = 'pill-list';
+            // Point intro pills to the matching H2 anchor IDs
+            node.querySelectorAll('a').forEach(a => {
+              const targetId = slugify(a.textContent);
+              a.setAttribute('href', `#${targetId}`);
+            });
+          } else {
+            node.className = 'resource-list';
+            // Clean up separator dots between multiple button links in a row
+            node.querySelectorAll('li').forEach(li => {
+              Array.from(li.childNodes).forEach(child => {
+                if (child.nodeType === 3 && child.textContent.includes('·')) {
+                  child.textContent = child.textContent.replace(/·/g, '').trim();
+                }
+              });
+            });
+          }
+        }
+        currentBox.appendChild(node);
+      });
+
+      rawContainer.innerHTML = '';
+      rawContainer.appendChild(fragment);
     }
 
     async function loadArticle() {
@@ -249,9 +496,9 @@
         if (!res.ok) throw new Error(`HTTP ${res.status}`);
         const md = await res.text();
         main.innerHTML = marked.parse(md);
-        enhanceRenderedContent(main);
+        buildFirmwareLayout(main);
       } catch (err) {
-        main.innerHTML = `<p>Could not load <code>article.md</code>: ${err.message}</p>`;
+        main.innerHTML = `<div class="content-box"><p>Could not load <code>article.md</code>: ${err.message}</p></div>`;
       }
     }
 
