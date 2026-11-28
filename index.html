@@ -376,6 +376,12 @@
       border: 0;
     }
 
+    @media (max-width: 768px) {
+      .desktop-only {
+        display: none !important;
+      }
+    }
+
     @media (max-width: 640px) {
       .resource-list li > strong:first-child {
         width: 100%;
@@ -400,7 +406,7 @@
         <span class="brand-eyebrow">Residency 2026</span>
       </a>
       <div class="nav-actions">
-        <a class="btn-solid" href="https://flash.daisy.audio/" target="_blank" rel="noopener">Daisy Web Flasher ↗</a>
+        <a class="btn-solid desktop-only" href="https://flash.daisy.audio/" target="_blank" rel="noopener">Daisy Web Flasher ↗</a>
         <a class="btn-outline" href="https://www.synthux.academy/firmware" target="_blank" rel="noopener">Synthux Firmware ↗</a>
         <a class="btn-outline" href="https://github.com/Synthux-Academy/residency-2026" target="_blank" rel="noopener">GitHub Repo ↗</a>
       </div>
