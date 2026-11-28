@@ -24,18 +24,18 @@
 ---
 
 ### 2. GitHub Repository, License & README Audit Table
-*Reference standard: [Simple Touch Labels — README Minimum](https://jonwaterschoot.github.io/simple-touch-labels/guide.html#readme-minimum) (Required: Description + Table of Controls; Preferred: Image, Video link, Full custom manual/PDF/website, License).*
+*Reference standards: [Simple Touch Labels — README Minimum](https://jonwaterschoot.github.io/simple-touch-labels/guide.html#readme-minimum) and [`Synthux-Academy/community-instruments`](https://github.com/Synthux-Academy/community-instruments) directory requirements.*
 
-| Project | GitHub Repo | License | GitHub Release (`.bin`) | Source Code | README: Description | README: Controls Table | README: Image | README: Video Link | README: Custom Manual / Website | GitHub Action Needed |
-| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :--- |
-| **Clessidra** | [Repo](https://github.com/francesco-di-maggio/clessidra) | ✅ **MIT** | ✅ (`v0.3.3`) | ✅ | ✅ | ✅ (Markdown table w/ `S`/`P` IDs) | ✅ (`touch.jpeg`) | ✅ | ✅ (PDF, Controls page, Browser demo) | Complete — gold standard |
-| **TouchBends** | [Repo](https://github.com/vincentltm/TouchBends/) | ✅ **MIT** | ✅ (`v0.9.1`) | ✅ | ✅ | ⚠️ (Bullet lists + ASCII pad map; no `S`/`P` table) | ✅ (`touchbends_layout.jpg`) | ✅ | ✅ (Full manual in README + tech ref) | Optional: add `S`/`P` hardware IDs to controls list/table |
-| **Lapses** | [Repo](https://github.com/Oran2009/lapses) | ❌ **None** | ⚠️ (No Release; `lapses.bin` in `main`) | ✅ (`firmware/`) | ⚠️ (1-line subtitle only) | ❌ (Only embedded `manual.png` image) | ✅ (`manual.png`) | ✅ | ⚠️ (`manual.png` in repo; `lapses-manual.pdf` in this repo) | Add `LICENSE`; publish a GitHub Release; add text description & controls table to README |
-| **Nuut** | [Repo](https://github.com/elaviolet/nuut) | ✅ **MIT** *(+LGPL DaisySP note)* | ✅ (`v.0.3` — QSPI bootloader) | ✅ | ✅ | ⚠️ (Lists w/ `S`/`P` IDs + tables for 2nd layer/events/MIDI) | ✅ (`touch_nuut.png`) | ❌ | ✅ ([PDF Manual](https://ametistawaves.com/nuut/Nuut-Manual-v0.2.pdf) + [Web App](https://ametistawaves.com/nuut/)) | Add YouTube video link to README; optionally convert main controls list to markdown table |
-| **Glór na Sí** | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | No GitHub repo yet |
-| **TouchTape** | ❌ | ❌ | ❌ | ❌ | *(Drafted in `touchtape_notion.md`)* | *(Drafted in `touchtape_notion.md` w/ `S`/`P` tables)* | *(Has `image.png`)* | *(In Notion doc)* | ❌ | `touchtape_notion.md` is already formatted as a complete GitHub README — just needs a repo & license! |
-| **Ceres** | [Repo](https://github.com/chrisades/Ceres) | ✅ **GPL-3.0** | ✅ (`v0.4`) | ✅ | ✅ | ⚠️ (Bullet lists w/ `S`/`P` IDs, not a table) | ✅ (`touch.jpeg`) | ✅ | ❌ (`## MANUAL` section is commented out in HTML) | Uncomment/finish manual in README; optionally format controls list as a table |
-| **Touch PING** | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | No GitHub repo yet |
+| Project | GitHub Repo | License | GitHub Release (`.bin`) | Source Code | README: Description | README: Controls Table | README: Image | README: Video Link | README: Custom Manual / Website | [`community-instruments`](https://github.com/Synthux-Academy/community-instruments) To-Do | GitHub Action Needed |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :--- |
+| **Clessidra** | [Repo](https://github.com/francesco-di-maggio/clessidra) | ✅ **MIT** | ✅ (`v0.3.3`) | ✅ | ✅ | ✅ (Markdown table w/ `S`/`P` IDs) | ✅ (`touch.jpeg`) | ✅ | ✅ (PDF, Controls page, Browser demo) | ⏳ **Ready to add** (`projects/clessidra.json`) | Complete — gold standard |
+| **TouchBends** | [Repo](https://github.com/vincentltm/TouchBends/) | ✅ **MIT** | ✅ (`v0.9.1`) | ✅ | ✅ | ⚠️ (Bullet lists + ASCII pad map; no `S`/`P` table) | ✅ (`touchbends_layout.jpg`) | ✅ | ✅ (Full manual in README + tech ref) | ⏳ **Ready to add** (`projects/touchbends.json`) | Optional: add `S`/`P` hardware IDs to controls list/table |
+| **Lapses** | [Repo](https://github.com/Oran2009/lapses) | ❌ **None** | ⚠️ (No Release; `lapses.bin` in `main`) | ✅ (`firmware/`) | ⚠️ (1-line subtitle only) | ❌ (Only embedded `manual.png` image) | ✅ (`manual.png`) | ✅ | ⚠️ (`manual.png` in repo; `lapses-manual.pdf` in this repo) | ⚠️ **Passes schema, warns on no Release** (`projects/lapses.json`) | Add `LICENSE`; publish a GitHub Release; add text description & controls table to README |
+| **Nuut** | [Repo](https://github.com/elaviolet/nuut) | ✅ **MIT** *(+LGPL DaisySP note)* | ✅ (`v.0.3` — QSPI bootloader) | ✅ | ✅ | ⚠️ (Lists w/ `S`/`P` IDs + tables for 2nd layer/events/MIDI) | ✅ (`touch_nuut.png`) | ❌ | ✅ ([PDF Manual](https://ametistawaves.com/nuut/Nuut-Manual-v0.2.pdf) + [Web App](https://ametistawaves.com/nuut/)) | ⏳ **Ready to add** (`projects/nuut.json`) | Add YouTube video link to README; optionally convert main controls list to markdown table |
+| **Glór na Sí** | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ **Blocked** (needs dedicated repo URL) | Create dedicated GitHub/Codeberg repo |
+| **TouchTape** | ❌ | ❌ | ❌ | ❌ | *(Drafted in `touchtape_notion.md`)* | *(Drafted in `touchtape_notion.md` w/ `S`/`P` tables)* | *(Has `image.png`)* | *(In Notion doc)* | ❌ | ❌ **Blocked** (needs dedicated repo URL) | `touchtape_notion.md` is already formatted as a complete GitHub README — just needs a repo & license! |
+| **Ceres** | [Repo](https://github.com/chrisades/Ceres) | ✅ **GPL-3.0** | ✅ (`v0.4`) | ✅ | ✅ | ⚠️ (Bullet lists w/ `S`/`P` IDs, not a table) | ✅ (`touch.jpeg`) | ✅ | ❌ (`## MANUAL` section is commented out in HTML) | ⏳ **Ready to add** (`projects/ceres.json`) | Uncomment/finish manual in README; optionally format controls list as a table |
+| **Touch PING** | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ **Blocked** (needs dedicated repo URL) | Create dedicated GitHub/Codeberg repo |
 
 ---
 
@@ -51,6 +51,116 @@
 | **TouchTape** | [`touchtape/touchtape_notion.md`](./touchtape/touchtape_notion.md) | ✅ Markdown manual with Knobs, Faders, Switches, Pads, 2nd layer (`P01 + S35`), LED, and "How to play it" tip | ✅ Full markdown tables for Knobs (`S30–S35`), Faders (`S36–S37`), Switches (`S07–S10`), Pads (`P01–P11`) | None yet ([`touchtape/image.png`](./touchtape/image.png) is standard `simple-touch-labels` photo) | ❌ No custom faceplate artwork yet |
 | **Ceres** | [`ceres/README.md`](./ceres/README.md) (partial; `## MANUAL` commented out) | ⚠️ Only basic control list visible in README; detailed sections (*Trill Voice*, *Morphing*, *Modulation*, *Fractalize*, *Ascend*) are commented out in HTML | ✅ Bullet list maps `S07–S10`, `S30–S37`, `P00–P11` (uses `touch.jpeg` reference image) | None yet (*"Faceplate coming soon..."*) | ❌ No custom faceplate artwork yet |
 | **Touch PING** | [`touch-ping/TOUCH_PING_MANUAL.pdf`](./touch-ping/TOUCH_PING_MANUAL.pdf) (1 p.) | ✅ Full 1-page PDF manual: custom panel layout on left + complete control descriptions (*Sound Parameters*, *Sequencing & Rhythm*, *Performance*) on right | ✅ Complete `S30–S37`, `S07–S10`, `P00–P11` mapping (`P02` Shift marked TBD) | Embedded on left half of `TOUCH_PING_MANUAL.pdf` | ⚠️ Clean pink/black vector faceplate artwork embedded in PDF manual (no standalone SVG/PDF cut file) |
+
+---
+
+### 4. Integration Plan & To-Do for [`Synthux-Academy/community-instruments`](https://github.com/Synthux-Academy/community-instruments)
+
+Currently, [`Synthux-Academy/residency-2026`](https://github.com/Synthux-Academy/residency-2026) serves as the dedicated hub for the Residency 2026 cohort. To unify all available firmwares under [`Synthux-Academy/community-instruments`](https://github.com/Synthux-Academy/community-instruments) in the future, here are the technical constraints of `community-instruments` (`schema/project.schema.json`) and how we can accommodate Residency projects:
+
+#### A. Schema & Validator Constraints in `community-instruments`
+1. **Strict Root Repository URL (`repo`):**
+   - `project.schema.json` requires `repo` to match `^https://(github\.com|codeberg\.org)/[A-Za-z0-9._-]+/[A-Za-z0-9._-]+$` (no subpaths like `/tree/main/glor-na-si`) and enforces **unique `(repo, platform)` pairs** across `projects/*.json`.
+   - **Impact:**
+     - **5 projects are ready now:** **Clessidra**, **TouchBends**, **Lapses**, **Nuut**, and **Ceres** already have their own public GitHub repositories.
+     - **3 projects need a dedicated repo URL:** **Glór na Sí**, **TouchTape**, and **Touch PING** cannot point to subfolders of `Synthux-Academy/residency-2026` under the current schema. Either the creators publish their own GitHub/Codeberg repos, Synthux hosts individual repos (`Synthux-Academy/glor-na-si`, etc.), or `project.schema.json` is relaxed to allow repository subpaths.
+2. **One-Line Description (`<= 200` chars, no newlines):**
+   - Each `projects/<id>.json` requires a concise single-line summary up to 200 characters.
+
+#### B. How to Distinguish "Residency" vs. "Community" Projects in `community-instruments`
+Residency instruments are a category of their own: they are developed in a mentored cohort with peer testing and receive official physical faceplates on the Synthux store, whereas standard `community-instruments` entries carry a *"Listing is not endorsement"* disclaimer. Two clean ways to accommodate this in `community-instruments`:
+
+1. **Option 1 — Maintainer-Controlled Overlay File (Zero Schema Change, Recommended):**
+   - `community-instruments/README.md` already notes under *Future extensions*: *"Maintainer-controlled data such as a `verified` tier or firmware hashes is intentionally not in contributor-edited files. When introduced, it will live separately (e.g. a `verified.json` owned via CODEOWNERS)."*
+   - We can add a maintainer-owned `programs.json` (or `residency.json`) in `community-instruments` that maps project IDs (`"clessidra"`, `"touchbends"`, `"lapses"`, `"nuut"`, `"ceres"`, etc.) to `{ "program": "Residency 2026", "cohort": 2, "showcase_url": "https://synthux-academy.github.io/residency-2026/" }`.
+   - `scripts/build-site.mjs` can then render a **"Residency 2026"** badge and a filter toggle on the directory site without altering `project.schema.json`.
+2. **Option 2 — Optional Schema Property (`program` or `tags`):**
+   - Add an optional `"program": "residency-2026"` field to `schema/project.schema.json` so entries stay backward-compatible while allowing the site builder and `dist/projects.json` consumers to filter by residency cohort.
+
+<details>
+<summary>Pre-Drafted <code>projects/&lt;id&gt;.json</code> Entries for the 5 Ready GitHub Projects (Schema v1 Valid)</summary>
+
+**`projects/clessidra.json`**
+```json
+{
+  "schema_version": 1,
+  "id": "clessidra",
+  "name": "Clessidra",
+  "description": "A real-time granular touch sampler inspired by the hourglass for stretching, freezing, and slicing time.",
+  "author": {
+    "name": "Francesco Di Maggio",
+    "url": "https://francescodimaggio.nl/clessidra/"
+  },
+  "repo": "https://github.com/francesco-di-maggio/clessidra",
+  "platform": "touch"
+}
+```
+
+**`projects/touchbends.json`**
+```json
+{
+  "schema_version": 1,
+  "id": "touchbends",
+  "name": "TouchBends",
+  "description": "A virtual circuit bending laboratory and lo-fi delay that can be shorted, starved, and corrupted with your fingers.",
+  "author": {
+    "name": "Vincent Maurer",
+    "url": "https://github.com/vincentltm"
+  },
+  "repo": "https://github.com/vincentltm/TouchBends",
+  "platform": "touch"
+}
+```
+
+**`projects/lapses.json`**
+```json
+{
+  "schema_version": 1,
+  "id": "lapses",
+  "name": "Lapses",
+  "description": "A (weird) polyphonic drone synthesizer with a set of constraints that are meant to be broken.",
+  "author": {
+    "name": "Ben Hoang",
+    "url": "https://github.com/Oran2009"
+  },
+  "repo": "https://github.com/Oran2009/lapses",
+  "platform": "touch"
+}
+```
+
+**`projects/nuut.json`**
+```json
+{
+  "schema_version": 1,
+  "id": "nuut",
+  "name": "Nuut",
+  "description": "Experimental polyphonic generative synthesizer inspired by celestial harmony, planetary motion, and astrological aspects.",
+  "author": {
+    "name": "Daniela Bevilacqua (Elaviolet)",
+    "url": "https://ametistawaves.com/nuut"
+  },
+  "repo": "https://github.com/elaviolet/nuut",
+  "platform": "touch"
+}
+```
+
+**`projects/ceres.json`**
+```json
+{
+  "schema_version": 1,
+  "id": "ceres",
+  "name": "Ceres",
+  "description": "A polytrillic synthesizer where alternating tones morph into chaotic, exploratory, and extraterrestrial soundscapes.",
+  "author": {
+    "name": "Chris Ades (Volt Arcana)",
+    "url": "https://github.com/chrisades"
+  },
+  "repo": "https://github.com/chrisades/Ceres",
+  "platform": "touch"
+}
+```
+
+</details>
 
 ---
 
