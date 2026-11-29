@@ -15,7 +15,7 @@
 | **Clessidra** | Francesco Di Maggio | ✅ 65w / 4s | ✅ Public (GitHub Release) | ✅ | ✅ Public (PDF, PNG/SVG faceplate, Live Demo, Feedback) | ✅ | ✅ | **Ready** |
 | **TouchBends** | Vincent Maurer | ✅ 71w / 4s *(+18w beta note)* | ✅ Public (GitHub Release) | ✅ | ✅ Public (GitHub README manual, SVG faceplate, JPG layout) | ✅ | ❌ | Add Discord link |
 | **Lapses** | Ben Hoang | ⚠️ 16w / 1s *(too short)* | ✅ Public (GitHub `/raw/` link) | ✅ | ✅ Public (`manual.png` in creator repo + `lapses/lapses-manual.pdf` in this repo) | ✅ | ❌ | Expand description (≥2 sentences); add Discord link |
-| **Nuut** | Daniela Bevilacqua (Elaviolet) | ✅ 40w / 2s | ✅ Public (GitHub Release) | ✅ | ✅ Public ([PDF Manual](https://ametistawaves.com/nuut/Nuut-Manual-v0.2.pdf), [Website & Live Playable Demo](https://ametistawaves.com/nuut)) | ✅ | ❌ | Add Discord link |
+| **Nuut** | Daniela Bevilacqua (Elaviolet) | ✅ 40w / 2s | ✅ Public (GitHub Release) | ✅ | ✅ Public ([PDF Manual](https://ametistawaves.com/nuut/Nuut-Manual-v0.2.pdf), [Website & Live Playable Demo](https://ametistawaves.com/nuut)) | ✅ | ✅ | **Ready** |
 | **Glór na Sí** | Joe Holland (SquareWave Studio) | ✅ 66w / 4s | ✅ Hosted in [`glor-na-si/`](./glor-na-si/) | ❌ | ✅ Hosted in [`glor-na-si/`](./glor-na-si/) (`Glor-na-Si-Quick-Manual.pdf` + 2 concept UI JPGs) | ✅ | ✅ | **Ready via this repo** (until creator makes a GitHub repo) |
 | **TouchTape** | Mykyta Loginov | ✅ 65w / 4s | ✅ Hosted in [`touchtape/`](./touchtape/) | ❌ | ✅ Hosted in [`touchtape/`](./touchtape/) (`touchtape_notion.md` + `image.png`) | ✅ | ✅ | **Ready via this repo** (until creator makes a GitHub repo) |
 | **Ceres** | Chris Ades (Volt Arcana) | ✅ 51w / 2s | ✅ Public (GitHub Release) | ✅ | ⚠️ GitHub README only (Faceplate coming soon) | ✅ | ❌ | Add Discord link |
@@ -28,7 +28,7 @@
 
 | Project | GitHub Repo | License | GitHub Release (`.bin`) | Source Code | README: Description | README: Controls Table | README: Image | README: Video Link | README: Custom Manual / Website | [`community-instruments`](https://github.com/Synthux-Academy/community-instruments) To-Do | GitHub Action Needed |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :--- |
-| **Clessidra** | [Repo](https://github.com/francesco-di-maggio/clessidra) | ✅ **MIT** | ✅ (`v0.3.3`) | ✅ | ✅ | ✅ (Markdown table w/ `S`/`P` IDs) | ✅ (`touch.jpeg`) | ✅ | ✅ (PDF, Controls page, Browser demo) | ⏳ **Ready to add** (`projects/clessidra.json`) | Complete — gold standard |
+| **Clessidra** | [Repo](https://github.com/francesco-di-maggio/clessidra) | ✅ **MIT** | ✅ (`v0.3.3`) | ✅ | ✅ | ✅ (Markdown table w/ `S`/`P` IDs) | ✅ (`faceplate/clessidra-faceplate.png`) | ✅ | ✅ (Website, PDF, Feedback) | ⏳ **Ready to add** (`projects/clessidra.json`) | Complete |
 | **TouchBends** | [Repo](https://github.com/vincentltm/TouchBends/) | ✅ **MIT** | ✅ (`v0.9.1`) | ✅ | ✅ | ⚠️ (Bullet lists + ASCII pad map; no `S`/`P` table) | ✅ (`touchbends_layout.jpg`) | ✅ | ✅ (Full manual in README + tech ref) | ⏳ **Ready to add** (`projects/touchbends.json`) | Optional: add `S`/`P` hardware IDs to controls list/table |
 | **Lapses** | [Repo](https://github.com/Oran2009/lapses) | ❌ **None** | ⚠️ (No Release; `lapses.bin` in `main`) | ✅ (`firmware/`) | ⚠️ (1-line subtitle only) | ❌ (Only embedded `manual.png` image) | ✅ (`manual.png`) | ✅ | ⚠️ (`manual.png` in repo; `lapses-manual.pdf` in this repo) | ⚠️ **Passes schema, warns on no Release** (`projects/lapses.json`) | Add `LICENSE`; publish a GitHub Release; add text description & controls table to README |
 | **Nuut** | [Repo](https://github.com/elaviolet/nuut) | ✅ **MIT** *(+LGPL DaisySP note)* | ✅ (`v.0.3` — QSPI bootloader) | ✅ | ✅ | ⚠️ (Lists w/ `S`/`P` IDs + tables for 2nd layer/events/MIDI) | ✅ (`touch_nuut.png`) | ❌ | ✅ ([PDF Manual](https://ametistawaves.com/nuut/Nuut-Manual-v0.2.pdf) + [Web App](https://ametistawaves.com/nuut/)) | ⏳ **Ready to add** (`projects/nuut.json`) | Add YouTube video link to README; optionally convert main controls list to markdown table |
@@ -165,6 +165,8 @@ Residency instruments are a category of their own: they are developed in a mento
 ---
 
 # Synthux Residency Firmwares (Full Extended Reference)
+
+![Synthux Residency 2026 instruments](./header-collage.jpg)
 
 This edition of the Synthux Residency moved from last year's underlying Spotykach hardware to Simple Touch to broaden access and try a new timeline. This is also a huge bonus for any Simple Touch owners out there: find a list below of new **free firmwares** to play with. All of them have a unique approach to sound creation.
 
@@ -396,7 +398,7 @@ Experimental polyphonic generative synthesizer inspired by celestial harmony, pl
 
 ### Discord post
 
-- *(Pending Discord thread link)*
+- [Discord Thread](https://discord.com/channels/802197755442626590/1576351002469072906)
 
 ### Archived Files in [`nuut/`](./nuut/)
 

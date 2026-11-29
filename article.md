@@ -1,5 +1,7 @@
 # Synthux Residency Firmwares
 
+![Synthux Residency 2026 instruments](./header-collage.jpg)
+
 This edition of the Synthux Residency moved from last year's underlying Spotykach hardware to Simple Touch to broaden access and try a new timeline. This is also a huge bonus for any Simple Touch owners out there: find a list below of new **free firmwares** to play with. All of them have a unique approach to sound creation.
 
 The goal of the residencies is to deepen instrument-making skills and think closely about how UI and UX connect to an instrument's story. With code and hardware getting more accessible, storytelling gets to become the lead character.
@@ -70,6 +72,7 @@ Experimental polyphonic generative synthesizer inspired by celestial harmony, pl
 - **Firmware:** [Direct Download (`nuut.bin`)](https://github.com/elaviolet/nuut/releases/latest/download/nuut.bin) · [All Releases](https://github.com/elaviolet/nuut/releases) · [GitHub](https://github.com/elaviolet/nuut)
 - **Manual:** [Manual (PDF)](https://ametistawaves.com/nuut/Nuut-Manual-v0.2.pdf)
 - **Website:** [Website & Live Playable Demo](https://ametistawaves.com/nuut)
+- **Discord:** [Discord Thread](https://discord.com/channels/802197755442626590/1576351002469072906)
 - **Video:** [Watch on YouTube](https://www.youtube.com/watch?v=MZNOIBfPbqk)
 
 https://www.youtube.com/watch?v=MZNOIBfPbqk

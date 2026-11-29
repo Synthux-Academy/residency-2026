@@ -224,6 +224,27 @@
       max-width: 78ch;
     }
 
+    p:has(> img:only-child) {
+      max-width: none;
+      margin: 0 0 24px;
+    }
+
+    .content-box img {
+      display: block;
+      width: 100%;
+      height: auto;
+      border-radius: 6px;
+      border: 1px solid var(--border);
+    }
+
+    .project-card img {
+      display: block;
+      max-width: 100%;
+      height: auto;
+      border-radius: 6px;
+      border: 1px solid var(--border);
+    }
+
     a {
       color: var(--cream);
       text-decoration: none;
