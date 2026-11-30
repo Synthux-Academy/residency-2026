@@ -168,7 +168,7 @@ Residency instruments are a category of their own: they are developed in a mento
 
 ![Synthux Residency 2026 instruments](./header-collage.jpg)
 
-Simple Touch 2 has eight new firmwares, from a granular sampler to tape loops, pinging filters and virtual circuit bending. Cohort #02 of the Synthux Residency is ready for you to try them. All are free to download and flash. Learn more below.
+Simple Touch 2 has eight new firmwares, from a granular sampler to tape loops, pinging filters and virtual circuit bending. Cohort #02 of the Synthux Residency is ready for you to try them. All are free and open source. Learn more below.
 
 This edition of the Synthux Residency moved from last year's underlying Spotykach hardware to Simple Touch to broaden access and try a new timeline. For Simple Touch owners, that means eight new **free firmwares** to explore, each with its own approach to sound creation.
 
