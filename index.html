@@ -229,6 +229,13 @@
       margin: 0 0 24px;
     }
 
+    .content-box > p:has(> img:only-child) + p {
+      font-size: 18px;
+      line-height: 1.55;
+      color: #ffaa0e;
+      margin-bottom: 20px;
+    }
+
     .content-box img {
       display: block;
       width: 100%;
@@ -272,38 +279,73 @@
       font-size: 12px !important;
     }
 
-    /* Jump pill list matching .firmware-module__instrumentPill */
-    .pill-list {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 12px;
-      margin: 24px 0 8px;
+    /* Instrument overview cards */
+    .instrument-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+      gap: 14px;
+      margin: 28px 0 8px;
       padding: 0;
       list-style: none;
     }
 
-    .pill-list li {
+    .instrument-grid li {
       margin: 0;
     }
 
-    .pill-list a {
-      display: inline-block;
+    .instrument-grid a {
+      display: flex;
+      flex-direction: column;
+      height: 100%;
       cursor: pointer;
       color: var(--text);
-      background-color: var(--border);
+      background-color: var(--panel-alt);
       border: 1px solid var(--border);
-      border-radius: 12px;
-      padding: 8px 18px;
-      font-size: 15px;
+      border-radius: 10px;
+      padding: 16px 18px;
       text-decoration: none;
-      transition: all 0.3s ease-in-out;
+      transition: all 0.25s ease-in-out;
     }
 
-    .pill-list a:hover {
+    .instrument-grid .card-title {
+      font-size: 16px;
+      font-weight: 700;
+      line-height: 1.25;
+      color: var(--text);
+    }
+
+    .instrument-grid .card-creator {
+      font-size: 13px;
+      font-weight: 500;
+      line-height: 1.35;
+      color: var(--cream);
+      margin-top: 3px;
+    }
+
+    .instrument-grid .card-desc {
+      font-size: 13.5px;
+      line-height: 1.4;
+      color: #c8c8c8;
+      margin-top: 10px;
+    }
+
+    .instrument-grid a:hover {
       color: var(--dark-text);
       background-color: var(--cream);
       border-color: var(--cream);
       text-decoration: none;
+    }
+
+    .instrument-grid a:hover .card-title {
+      color: var(--dark-text);
+    }
+
+    .instrument-grid a:hover .card-creator {
+      color: #4a4228;
+    }
+
+    .instrument-grid a:hover .card-desc {
+      color: var(--dark-text);
     }
 
     /* Resource links list inside each project card */
@@ -491,11 +533,57 @@
         }
         if (node.nodeType === 1 && node.tagName === 'UL') {
           if (currentBox.classList.contains('content-box')) {
-            node.className = 'pill-list';
-            // Point intro pills to the matching H2 anchor IDs
-            node.querySelectorAll('a').forEach(a => {
-              const targetId = slugify(a.textContent);
-              a.setAttribute('href', `#${targetId}`);
+            node.className = 'instrument-grid';
+            node.querySelectorAll('li').forEach(li => {
+              const a = li.querySelector('a');
+              if (!a) return;
+
+              const strong = a.querySelector('strong');
+              const fullLinkText = a.textContent.trim();
+              const title = strong ? strong.textContent.trim() : fullLinkText;
+              const targetId = slugify(fullLinkText);
+              const creator = strong
+                ? fullLinkText.slice(strong.textContent.length).replace(/^[\s·—–-]+/, '').trim()
+                : '';
+
+              const descParts = [];
+              let afterLink = false;
+              Array.from(li.childNodes).forEach(child => {
+                if (child === a) {
+                  afterLink = true;
+                  return;
+                }
+                if (!afterLink) return;
+                if (child.nodeType === 1 && child.tagName === 'BR') return;
+                const txt = child.textContent.trim();
+                if (txt) descParts.push(txt);
+              });
+              const description = descParts.join(' ');
+
+              const cardLink = document.createElement('a');
+              cardLink.setAttribute('href', `#${targetId}`);
+
+              const titleEl = document.createElement('span');
+              titleEl.className = 'card-title';
+              titleEl.textContent = title;
+              cardLink.appendChild(titleEl);
+
+              if (creator) {
+                const creatorEl = document.createElement('span');
+                creatorEl.className = 'card-creator';
+                creatorEl.textContent = creator;
+                cardLink.appendChild(creatorEl);
+              }
+
+              if (description) {
+                const descEl = document.createElement('span');
+                descEl.className = 'card-desc';
+                descEl.textContent = description;
+                cardLink.appendChild(descEl);
+              }
+
+              li.innerHTML = '';
+              li.appendChild(cardLink);
             });
           } else {
             node.className = 'resource-list';
@@ -514,6 +602,15 @@
 
       rawContainer.innerHTML = '';
       rawContainer.appendChild(fragment);
+
+      // Open all non-anchor links rendered from article.md in a new tab
+      rawContainer.querySelectorAll('a[href]').forEach(a => {
+        const href = a.getAttribute('href');
+        if (href && !href.startsWith('#')) {
+          a.setAttribute('target', '_blank');
+          a.setAttribute('rel', 'noopener noreferrer');
+        }
+      });
     }
 
     async function loadArticle() {

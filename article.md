@@ -2,7 +2,9 @@
 
 ![Synthux Residency 2026 instruments](./header-collage.jpg)
 
-This edition of the Synthux Residency moved from last year's underlying Spotykach hardware to Simple Touch to broaden access and try a new timeline. This is also a huge bonus for any Simple Touch owners out there: find a list below of new **free firmwares** to play with. All of them have a unique approach to sound creation.
+Simple Touch 2 has eight new firmwares, from a granular sampler to tape loops, pinging filters and virtual circuit bending. Cohort #02 of the Synthux Residency is ready for you to try them. All are free to download and flash. Learn more below.
+
+This edition of the Synthux Residency moved from last year's underlying Spotykach hardware to Simple Touch to broaden access and try a new timeline. For Simple Touch owners, that means eight new **free firmwares** to explore, each with its own approach to sound creation.
 
 The goal of the residencies is to deepen instrument-making skills and think closely about how UI and UX connect to an instrument's story. With code and hardware getting more accessible, storytelling gets to become the lead character.
 
@@ -12,18 +14,18 @@ Today they are opening their projects up to the community with current firmware 
 
 Please try the firmwares and share your thoughts. Praise, critique, and suggestions on the faceplates are all welcome and a big part of designing out in the open. Find the dedicated threads on our Discord or leave a comment on their YouTube channels, and have fun submerging yourself in these wonderful stories.
 
-- [**Clessidra** — Francesco Di Maggio](#clessidra--francesco-di-maggio)
-- [**TouchBends** — Vincent Maurer](#touchbends--vincent-maurer)
-- [**Lapses** — Ben Hoang](#lapses--ben-hoang)
-- [**Nuut** — Daniela Bevilacqua (Elaviolet)](#nuut--daniela-bevilacqua-elaviolet)
-- [**Glór na Sí: Voice of the Mound** — Joe Holland (SquareWave Studio)](#glór-na-sí-voice-of-the-mound--joe-holland-squarewave-studio)
-- [**TouchTape** — Mykyta Loginov](#touchtape--mykyta-loginov)
-- [**Ceres** — Chris Ades (Volt Arcana)](#ceres--chris-ades-volt-arcana)
-- [**Touch PING** — Hudson Kwantes](#touch-ping--hudson-kwantes)
+- [**Clessidra** · Francesco Di Maggio](#clessidra--francesco-di-maggio)<br>Granular synth inspired by the hourglass
+- [**TouchBends** · Vincent Maurer](#touchbends--vincent-maurer)<br>Virtual circuit bending laboratory
+- [**Lapses** · Ben Hoang](#lapses--ben-hoang)<br>Polyphonic drone synth with breakable constraints
+- [**Nuut** · Daniela Bevilacqua (Elaviolet)](#nuut--daniela-bevilacqua-elaviolet)<br>Generative synth driven by planetary motion
+- [**Glór na Sí: Voice of the Mound** · Joe Holland (SquareWave Studio)](#glór-na-sí-voice-of-the-mound--joe-holland-squarewave-studio)<br>Spatial voice and drum looper inspired by Newgrange
+- [**TouchTape** · Mykyta Loginov](#touchtape--mykyta-loginov)<br>Vintage tape looper with aging and noise
+- [**Ceres** · Chris Ades (Volt Arcana)](#ceres--chris-ades-volt-arcana)<br>Polytrillic synth for alien soundscapes
+- [**Touch PING** · Hudson Kwantes](#touch-ping--hudson-kwantes)<br>Pinged filter bank for polymetric percussion
 
 ---
 
-## Clessidra — Francesco Di Maggio
+## Clessidra · Francesco Di Maggio
 
 A real-time granular touch sampler for stretching, freezing and slicing time.
 
@@ -39,7 +41,7 @@ https://youtu.be/RqA2F2Bw7CE
 
 ---
 
-## TouchBends — Vincent Maurer
+## TouchBends · Vincent Maurer
 
 TouchBends is a virtual circuit bending laboratory for the Synthux Touch 2 platform, running on the Electro-Smith Daisy Seed.
 
@@ -53,7 +55,7 @@ https://www.youtube.com/watch?v=HYf-jqImdlk
 
 ---
 
-## Lapses — Ben Hoang
+## Lapses · Ben Hoang
 
 A (weird) polyphonic drone synthesizer with a set of constraints that are meant to be broken.
 
@@ -65,9 +67,9 @@ https://www.youtube.com/watch?v=dmhZW_1tfH4
 
 ---
 
-## Nuut — Daniela Bevilacqua (Elaviolet)
+## Nuut · Daniela Bevilacqua (Elaviolet)
 
-Experimental polyphonic generative synthesizer inspired by celestial harmony, planetary motion and astrological aspects. It also features a visual web extension—connected via MIDI or playable directly in the browser—to watch planetary motions and astrological aspects unfold in real time while playing.
+Experimental polyphonic generative synthesizer inspired by celestial harmony, planetary motion and astrological aspects. It also includes a visual web extension, connected via MIDI or playable directly in the browser, so you can watch planetary motions and astrological aspects unfold in real time while playing.
 
 - **Firmware:** [Direct Download (`nuut.bin`)](https://github.com/elaviolet/nuut/releases/latest/download/nuut.bin) · [All Releases](https://github.com/elaviolet/nuut/releases) · [GitHub](https://github.com/elaviolet/nuut)
 - **Manual:** [Manual (PDF)](https://ametistawaves.com/nuut/Nuut-Manual-v0.2.pdf)
@@ -79,7 +81,7 @@ https://www.youtube.com/watch?v=MZNOIBfPbqk
 
 ---
 
-## Glór na Sí: Voice of the Mound — Joe Holland (SquareWave Studio)
+## Glór na Sí: Voice of the Mound · Joe Holland (SquareWave Studio)
 
 Glór na Sí is a Simple Touch instrument inspired by the passage and chamber at Newgrange. I wanted to hear what an imagined ceremony might sound like from outside the mound, then walk towards it. You can layer voices, frame drum and sounds like stone taps and claps in separate loops. One fader places each sound; the other moves you through the space as you listen.
 
@@ -92,7 +94,7 @@ https://youtu.be/-YOGiZ0BaS8
 
 ---
 
-## TouchTape — Mykyta Loginov
+## TouchTape · Mykyta Loginov
 
 A little looper full of tape textures and noises.
 
@@ -107,7 +109,7 @@ https://www.youtube.com/watch?v=c0tNPKdhc3A
 
 ---
 
-## Ceres — Chris Ades (Volt Arcana)
+## Ceres · Chris Ades (Volt Arcana)
 
 Ceres is a polytrillic synthesizer where you summon alternating tones that morph into extraterrestrial soundscapes. Inspired by a mysterious 1989 audio tape recorded during a crop circle investigation (Operation White Crow) at Cheesefoot Head in England, Ceres can emulate the described recording and can ascend into chaotic, exploratory, and alien-like dimensions.
 
@@ -119,7 +121,7 @@ https://www.youtube.com/watch?v=DTg8Pl2peVQ
 
 ---
 
-## Touch PING — Hudson Kwantes
+## Touch PING · Hudson Kwantes
 
 A filter bank designed for experimental percussion, polymetric rhythms and fun spectral processing.
 

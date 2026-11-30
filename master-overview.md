@@ -168,7 +168,9 @@ Residency instruments are a category of their own: they are developed in a mento
 
 ![Synthux Residency 2026 instruments](./header-collage.jpg)
 
-This edition of the Synthux Residency moved from last year's underlying Spotykach hardware to Simple Touch to broaden access and try a new timeline. This is also a huge bonus for any Simple Touch owners out there: find a list below of new **free firmwares** to play with. All of them have a unique approach to sound creation.
+Simple Touch 2 has eight new firmwares, from a granular sampler to tape loops, pinging filters and virtual circuit bending. Cohort #02 of the Synthux Residency is ready for you to try them. All are free to download and flash. Learn more below.
+
+This edition of the Synthux Residency moved from last year's underlying Spotykach hardware to Simple Touch to broaden access and try a new timeline. For Simple Touch owners, that means eight new **free firmwares** to explore, each with its own approach to sound creation.
 
 The goal of the residencies is to deepen instrument-making skills and think closely about how UI and UX connect to an instrument's story. With code and hardware getting more accessible, storytelling gets to become the lead character.
 
@@ -178,14 +180,14 @@ Today they are opening their projects up to the community with current firmware 
 
 Please try the firmwares and share your thoughts. Praise, critique, and suggestions on the faceplates are all welcome and a big part of designing out in the open. Find the dedicated threads on our Discord or leave a comment on their YouTube channels, and have fun submerging yourself in these wonderful stories.
 
-- [**Clessidra** — Francesco Di Maggio](#clessidra---francesco-di-maggio)
-- [**TouchBends** — Vincent Maurer](#touchbends---vincent-maurer)
-- [**Lapses** — Ben Hoang](#lapses---ben-hoang)
-- [**Nuut** — Daniela Bevilacqua (Elaviolet)](#nuut---daniela-bevilacqua-elaviolet)
-- [**Glór na Sí: Voice of the Mound** — Joe Holland (SquareWave Studio)](#glór-na-sí-voice-of-the-mound---joe-holland-squarewave-studio)
-- [**TouchTape** — Mykyta Loginov](#touchtape---mykyta-loginov)
-- [**Ceres** — Chris Ades (Volt Arcana)](#ceres---chris-ades---volt-arcana)
-- [**Touch PING** — Hudson Kwantes](#touch-ping---hudson-kwantes)
+- [**Clessidra** · Francesco Di Maggio](#clessidra---francesco-di-maggio)<br>Granular synth inspired by the hourglass
+- [**TouchBends** · Vincent Maurer](#touchbends---vincent-maurer)<br>Virtual circuit bending laboratory
+- [**Lapses** · Ben Hoang](#lapses---ben-hoang)<br>Polyphonic drone synth with breakable constraints
+- [**Nuut** · Daniela Bevilacqua (Elaviolet)](#nuut---daniela-bevilacqua-elaviolet)<br>Generative synth driven by planetary motion
+- [**Glór na Sí: Voice of the Mound** · Joe Holland (SquareWave Studio)](#glór-na-sí-voice-of-the-mound---joe-holland-squarewave-studio)<br>Spatial voice and drum looper inspired by Newgrange
+- [**TouchTape** · Mykyta Loginov](#touchtape---mykyta-loginov)<br>Vintage tape looper with aging and noise
+- [**Ceres** · Chris Ades (Volt Arcana)](#ceres---chris-ades---volt-arcana)<br>Polytrillic synth for alien soundscapes
+- [**Touch PING** · Hudson Kwantes](#touch-ping---hudson-kwantes)<br>Pinged filter bank for polymetric percussion
 
 ---
 
