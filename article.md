@@ -49,6 +49,7 @@ It is a lo-fi delay that can be bent with your fingers from chorus to glitchy lo
 
 - **Firmware:** [Direct Download (`touchbends.bin`)](https://github.com/vincentltm/TouchBends/releases/latest/download/touchbends.bin) · [All Releases](https://github.com/vincentltm/TouchBends/releases) · [GitHub](https://github.com/vincentltm/TouchBends/)
 - **Manual & Faceplate:** [Manual (GitHub README)](https://github.com/vincentltm/TouchBends/#readme) · [Faceplate (SVG)](https://github.com/vincentltm/TouchBends/blob/beta/manual/touchbends_faceplate.svg) · [Layout Diagram](https://github.com/vincentltm/TouchBends/blob/beta/manual/touchbends_layout.jpg)
+- **Discord:** [Discord Thread](https://discord.com/channels/802197755442626590/1578088497040982116)
 - **Video:** [Watch on YouTube](https://www.youtube.com/watch?v=HYf-jqImdlk)
 
 https://www.youtube.com/watch?v=HYf-jqImdlk

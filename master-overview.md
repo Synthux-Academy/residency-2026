@@ -13,7 +13,7 @@
 | Project | Creator | Description (Words / Sentences) | Firmware (`.bin`) | GitHub Repo | Manual / Faceplate / Website | Video | Discord Post | Article To-Do / Missing for Publication |
 | :--- | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :--- |
 | **Clessidra** | Francesco Di Maggio | ✅ 65w / 4s | ✅ Public (GitHub Release) | ✅ | ✅ Public (PDF, PNG/SVG faceplate, Live Demo, Feedback) | ✅ | ✅ | **Ready** |
-| **TouchBends** | Vincent Maurer | ✅ 71w / 4s *(+18w beta note)* | ✅ Public (GitHub Release) | ✅ | ✅ Public (GitHub README manual, SVG faceplate, JPG layout) | ✅ | ❌ | Add Discord link |
+| **TouchBends** | Vincent Maurer | ✅ 71w / 4s *(+18w beta note)* | ✅ Public (GitHub Release) | ✅ | ✅ Public (GitHub README manual, SVG faceplate, JPG layout) | ✅ | ✅ | **Ready** |
 | **Lapses** | Ben Hoang | ⚠️ 16w / 1s *(too short)* | ✅ Public (GitHub `/raw/` link) | ✅ | ✅ Public (`manual.png` in creator repo + `lapses/lapses-manual.pdf` in this repo) | ✅ | ❌ | Expand description (≥2 sentences); add Discord link |
 | **Nuut** | Daniela Bevilacqua (Elaviolet) | ✅ 40w / 2s | ✅ Public (GitHub Release) | ✅ | ✅ Public ([PDF Manual](https://ametistawaves.com/nuut/Nuut-Manual-v0.2.pdf), [Website & Live Playable Demo](https://ametistawaves.com/nuut)) | ✅ | ✅ | **Ready** |
 | **Glór na Sí** | Joe Holland (SquareWave Studio) | ✅ 66w / 4s | ✅ Hosted in [`glor-na-si/`](./glor-na-si/) | ❌ | ✅ Hosted in [`glor-na-si/`](./glor-na-si/) (`Glor-na-Si-Quick-Manual.pdf` + 2 concept UI JPGs) | ✅ | ✅ | **Ready via this repo** (until creator makes a GitHub repo) |
@@ -331,7 +331,7 @@ You can bend as many pads together as your hands can reach, circuit bending is a
 
 ### Discord post
 
-- *(Pending Discord thread link)*
+- [Discord Thread](https://discord.com/channels/802197755442626590/1578088497040982116)
 
 ### Archived Files in [`touchbends/`](./touchbends/)
 
