@@ -62,6 +62,7 @@ A (weird) polyphonic drone synthesizer with a set of constraints that are meant 
 
 - **Firmware:** [Direct Download (`lapses.bin`)](https://github.com/Oran2009/lapses/raw/main/lapses.bin) · [GitHub](https://github.com/Oran2009/lapses)
 - **Manual & Faceplate:** [Manual (PDF)](https://github.com/Synthux-Academy/residency-2026/raw/main/lapses/lapses-manual.pdf) · [Panel Layout (PNG)](https://github.com/Oran2009/lapses/blob/main/manual.png)
+- **Discord:** [Discord Thread](https://discord.com/channels/802197755442626590/1578493417737031791)
 - **Video:** [Watch on YouTube](https://www.youtube.com/watch?v=dmhZW_1tfH4)
 
 https://www.youtube.com/watch?v=dmhZW_1tfH4

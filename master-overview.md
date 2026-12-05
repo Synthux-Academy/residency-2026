@@ -14,7 +14,7 @@
 | :--- | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :--- |
 | **Clessidra** | Francesco Di Maggio | ✅ 65w / 4s | ✅ Public (GitHub Release) | ✅ | ✅ Public (PDF, PNG/SVG faceplate, Live Demo, Feedback) | ✅ | ✅ | **Ready** |
 | **TouchBends** | Vincent Maurer | ✅ 71w / 4s *(+18w beta note)* | ✅ Public (GitHub Release) | ✅ | ✅ Public (GitHub README manual, SVG faceplate, JPG layout) | ✅ | ✅ | **Ready** |
-| **Lapses** | Ben Hoang | ⚠️ 16w / 1s *(too short)* | ✅ Public (GitHub `/raw/` link) | ✅ | ✅ Public (`manual.png` in creator repo + `lapses/lapses-manual.pdf` in this repo) | ✅ | ❌ | Expand description (≥2 sentences); add Discord link |
+| **Lapses** | Ben Hoang | ⚠️ 16w / 1s *(too short)* | ✅ Public (GitHub `/raw/` link) | ✅ | ✅ Public (`manual.png` in creator repo + `lapses/lapses-manual.pdf` in this repo) | ✅ | ✅ | Expand description (≥2 sentences) |
 | **Nuut** | Daniela Bevilacqua (Elaviolet) | ✅ 40w / 2s | ✅ Public (GitHub Release) | ✅ | ✅ Public ([PDF Manual](https://ametistawaves.com/nuut/Nuut-Manual-v0.2.pdf), [Website & Live Playable Demo](https://ametistawaves.com/nuut)) | ✅ | ✅ | **Ready** |
 | **Glór na Sí** | Joe Holland (SquareWave Studio) | ✅ 66w / 4s | ✅ Hosted in [`glor-na-si/`](./glor-na-si/) | ❌ | ✅ Hosted in [`glor-na-si/`](./glor-na-si/) (`Glor-na-Si-Quick-Manual.pdf` + 2 concept UI JPGs) | ✅ | ✅ | **Ready via this repo** (until creator makes a GitHub repo) |
 | **TouchTape** | Mykyta Loginov | ✅ 65w / 4s | ✅ Hosted in [`touchtape/`](./touchtape/) | ❌ | ✅ Hosted in [`touchtape/`](./touchtape/) (`touchtape_notion.md` + `image.png`) | ✅ | ✅ | **Ready via this repo** (until creator makes a GitHub repo) |
@@ -366,7 +366,7 @@ A (weird) polyphonic drone synthesizer with a set of constraints that are meant 
 
 ### Discord post
 
-- *(Pending Discord thread link)*
+- [Discord Thread](https://discord.com/channels/802197755442626590/1578493417737031791)
 
 ### Archived Files in [`lapses/`](./lapses/)
 
