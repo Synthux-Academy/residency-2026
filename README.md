@@ -24,7 +24,7 @@
 | **TouchBends** | Vincent Maurer | [GitHub](https://github.com/vincentltm/TouchBends/) · [Latest Releases](https://github.com/vincentltm/TouchBends/releases) | [`touchbends/`](./touchbends/) | MIT |
 | **Lapses** | Ben Hoang | [GitHub](https://github.com/Oran2009/lapses) | [`lapses/`](./lapses/) | *Unspecified* |
 | **Nuut** | Daniela Bevilacqua (Elaviolet) | [GitHub](https://github.com/elaviolet/nuut) · [Latest Releases](https://github.com/elaviolet/nuut/releases) · [Website & Live Playable Demo](https://ametistawaves.com/nuut) | [`nuut/`](./nuut/) | MIT *(+LGPL DaisySP)* |
-| **Glór na Sí: Voice of the Mound** | Joe Holland (SquareWave Studio) | *(Hosted in this repository)* | [`glor-na-si/`](./glor-na-si/) | *Unspecified* |
+| **Glór na Sí: Voice of the Mound** | Joe Holland (SquareWave Studio) | [GitHub](https://github.com/squarewave-studio/glor-na-si) · [Latest Releases](https://github.com/squarewave-studio/glor-na-si/releases) · [Browser Demo & Guided Tour](https://squarewave-studio.github.io/glor-na-si/) | [`glor-na-si/`](./glor-na-si/) | MIT |
 | **TouchTape** | Mykyta Loginov | *(Hosted in this repository)* | [`touchtape/`](./touchtape/) | *Unspecified* |
 | **Ceres** | Chris Ades (Volt Arcana) | [GitHub](https://github.com/chrisades/Ceres) · [Latest Releases](https://github.com/chrisades/Ceres/releases) | [`ceres/`](./ceres/) | GPL-3.0 |
 | **Touch PING** | Hudson Kwantes | *(Hosted in this repository)* | [`touch-ping/`](./touch-ping/) | *Unspecified* |

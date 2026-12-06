@@ -87,8 +87,9 @@ https://www.youtube.com/watch?v=MZNOIBfPbqk
 
 Glór na Sí is a Simple Touch instrument inspired by the passage and chamber at Newgrange. I wanted to hear what an imagined ceremony might sound like from outside the mound, then walk towards it. You can layer voices, frame drum and sounds like stone taps and claps in separate loops. One fader places each sound; the other moves you through the space as you listen.
 
-- **Firmware:** [Direct Download (`GlorNaSi-v08-p11-build30.bin`)](https://github.com/Synthux-Academy/residency-2026/raw/main/glor-na-si/GlorNaSi-v08-p11-build30.bin)
-- **Manual & Concept UI:** [Quick Manual (PDF)](https://github.com/Synthux-Academy/residency-2026/raw/main/glor-na-si/Glor-na-Si-Quick-Manual.pdf) · [Concept UI (Dark)](https://github.com/Synthux-Academy/residency-2026/blob/main/glor-na-si/glor-na-si-concept-dark.jpg) · [Concept UI (Light)](https://github.com/Synthux-Academy/residency-2026/blob/main/glor-na-si/glor-na-si-concept-light.jpg)
+- **Firmware:** [Direct Download (`GlorNaSi-v08-percussion-motion-build33.bin`)](https://github.com/squarewave-studio/glor-na-si/releases/download/v0.8.0/GlorNaSi-v08-percussion-motion-build33.bin) · [All Releases](https://github.com/squarewave-studio/glor-na-si/releases) · [GitHub](https://github.com/squarewave-studio/glor-na-si)
+- **Manual & Concept UI:** [Quick Manual (PDF)](https://squarewave-studio.github.io/glor-na-si/Glor-na-Si-Quick-Manual.pdf) · [Concept UI (Dark)](https://github.com/Synthux-Academy/residency-2026/blob/main/glor-na-si/glor-na-si-concept-dark.jpg) · [Concept UI (Light)](https://github.com/Synthux-Academy/residency-2026/blob/main/glor-na-si/glor-na-si-concept-light.jpg)
+- **Website:** [Browser Demo & Guided Tour](https://squarewave-studio.github.io/glor-na-si/)
 - **Discord:** [Discord Thread](https://discord.com/channels/802197755442626590/1571976251239964712)
 - **Video:** [Watch on YouTube](https://youtu.be/-YOGiZ0BaS8)
 

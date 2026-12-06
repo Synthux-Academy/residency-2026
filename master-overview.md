@@ -16,7 +16,7 @@
 | **TouchBends** | Vincent Maurer | ✅ 71w / 4s *(+18w beta note)* | ✅ Public (GitHub Release) | ✅ | ✅ Public (GitHub README manual, SVG faceplate, JPG layout) | ✅ | ✅ | **Ready** |
 | **Lapses** | Ben Hoang | ⚠️ 16w / 1s *(too short)* | ✅ Public (GitHub `/raw/` link) | ✅ | ✅ Public (`manual.png` in creator repo + `lapses/lapses-manual.pdf` in this repo) | ✅ | ✅ | Expand description (≥2 sentences) |
 | **Nuut** | Daniela Bevilacqua (Elaviolet) | ✅ 40w / 2s | ✅ Public (GitHub Release) | ✅ | ✅ Public ([PDF Manual](https://ametistawaves.com/nuut/Nuut-Manual-v0.2.pdf), [Website & Live Playable Demo](https://ametistawaves.com/nuut)) | ✅ | ✅ | **Ready** |
-| **Glór na Sí** | Joe Holland (SquareWave Studio) | ✅ 66w / 4s | ✅ Hosted in [`glor-na-si/`](./glor-na-si/) | ❌ | ✅ Hosted in [`glor-na-si/`](./glor-na-si/) (`Glor-na-Si-Quick-Manual.pdf` + 2 concept UI JPGs) | ✅ | ✅ | **Ready via this repo** (until creator makes a GitHub repo) |
+| **Glór na Sí** | Joe Holland (SquareWave Studio) | ✅ 66w / 4s | ✅ Public (GitHub Release) | ✅ | ✅ Public ([Quick Manual PDF](https://squarewave-studio.github.io/glor-na-si/Glor-na-Si-Quick-Manual.pdf), [Browser Demo & Guided Tour](https://squarewave-studio.github.io/glor-na-si/)) | ✅ | ✅ | **Ready** |
 | **TouchTape** | Mykyta Loginov | ✅ 65w / 4s | ✅ Hosted in [`touchtape/`](./touchtape/) | ❌ | ✅ Hosted in [`touchtape/`](./touchtape/) (`touchtape_notion.md` + `image.png`) | ✅ | ✅ | **Ready via this repo** (until creator makes a GitHub repo) |
 | **Ceres** | Chris Ades (Volt Arcana) | ✅ 51w / 2s | ✅ Public (GitHub Release) | ✅ | ⚠️ GitHub README only (Faceplate coming soon) | ✅ | ❌ | Add Discord link |
 | **Touch PING** | Hudson Kwantes | ⚠️ 13w / 1s *(too short)* | ✅ Hosted in [`touch-ping/`](./touch-ping/) | ❌ | ✅ Hosted in [`touch-ping/`](./touch-ping/) (`TOUCH_PING_MANUAL.pdf` — faceplate + manual) | ✅ | ❌ | Expand description (≥2 sentences); add Discord link |
@@ -32,7 +32,7 @@
 | **TouchBends** | [Repo](https://github.com/vincentltm/TouchBends/) | ✅ **MIT** | ✅ (`v0.9.1`) | ✅ | ✅ | ⚠️ (Bullet lists + ASCII pad map; no `S`/`P` table) | ✅ (`touchbends_layout.jpg`) | ✅ | ✅ (Full manual in README + tech ref) | ⏳ **Ready to add** (`projects/touchbends.json`) | Optional: add `S`/`P` hardware IDs to controls list/table |
 | **Lapses** | [Repo](https://github.com/Oran2009/lapses) | ❌ **None** | ⚠️ (No Release; `lapses.bin` in `main`) | ✅ (`firmware/`) | ⚠️ (1-line subtitle only) | ❌ (Only embedded `manual.png` image) | ✅ (`manual.png`) | ✅ | ⚠️ (`manual.png` in repo; `lapses-manual.pdf` in this repo) | ⚠️ **Passes schema, warns on no Release** (`projects/lapses.json`) | Add `LICENSE`; publish a GitHub Release; add text description & controls table to README |
 | **Nuut** | [Repo](https://github.com/elaviolet/nuut) | ✅ **MIT** *(+LGPL DaisySP note)* | ✅ (`v.0.3` — QSPI bootloader) | ✅ | ✅ | ⚠️ (Lists w/ `S`/`P` IDs + tables for 2nd layer/events/MIDI) | ✅ (`touch_nuut.png`) | ❌ | ✅ ([PDF Manual](https://ametistawaves.com/nuut/Nuut-Manual-v0.2.pdf) + [Web App](https://ametistawaves.com/nuut/)) | ⏳ **Ready to add** (`projects/nuut.json`) | Add YouTube video link to README; optionally convert main controls list to markdown table |
-| **Glór na Sí** | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ **Blocked** (needs dedicated repo URL) | Create dedicated GitHub/Codeberg repo |
+| **Glór na Sí** | [Repo](https://github.com/squarewave-studio/glor-na-si) | ✅ **MIT** | ✅ (`v0.8.0` pre-release; `v0.6` latest) | ✅ | ✅ | ⚠️ (In `docs/MANUAL.md` w/ `S`/`P` tables, not in README) | ❌ (`touch.jpeg` in repo, not in README) | ✅ | ✅ ([Quick Manual PDF](https://squarewave-studio.github.io/glor-na-si/Glor-na-Si-Quick-Manual.pdf) + [Browser Demo](https://squarewave-studio.github.io/glor-na-si/)) | ⏳ **Ready to add** (`projects/glor-na-si.json`) | Optional: embed `touch.jpeg` and summary controls table in README |
 | **TouchTape** | ❌ | ❌ | ❌ | ❌ | *(Drafted in `touchtape_notion.md`)* | *(Drafted in `touchtape_notion.md` w/ `S`/`P` tables)* | *(Has `image.png`)* | *(In Notion doc)* | ❌ | ❌ **Blocked** (needs dedicated repo URL) | `touchtape_notion.md` is already formatted as a complete GitHub README — just needs a repo & license! |
 | **Ceres** | [Repo](https://github.com/chrisades/Ceres) | ✅ **GPL-3.0** | ✅ (`v0.4`) | ✅ | ✅ | ⚠️ (Bullet lists w/ `S`/`P` IDs, not a table) | ✅ (`touch.jpeg`) | ✅ | ❌ (`## MANUAL` section is commented out in HTML) | ⏳ **Ready to add** (`projects/ceres.json`) | Uncomment/finish manual in README; optionally format controls list as a table |
 | **Touch PING** | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ **Blocked** (needs dedicated repo URL) | Create dedicated GitHub/Codeberg repo |
@@ -47,7 +47,7 @@
 | **TouchBends** | [`touchbends/README.md`](./touchbends/README.md) + [`technical_reference.md`](./touchbends/technical_reference.md) | ✅ Extensive playing guide ("Exploring the Bends" 1–6, power rail, controls) + technical DSP reference | ⚠️ Uses functional names (`AMP`, `FLT`, `MIX`, `CLK`, `DLY`, `FBK`, `OSC`, `VCC`) without `S30`/`P00` numbers | [`touchbends/touchbends_faceplate.svg`](./touchbends/touchbends_faceplate.svg) + [`touchbends_layout.jpg`](./touchbends/touchbends_layout.jpg) | ✅ Vector SVG faceplate + hand-drawn circuit flow layout diagram |
 | **Lapses** | [`lapses/lapses-manual.pdf`](./lapses/lapses-manual.pdf) (1 p.) & [`manual.png`](./lapses/manual.png) | ⚠️ 1-page visual panel diagram only (identical in PDF and PNG); no explanatory text for how controls/modes work | ⚠️ Visual placement on panel drawing only (no `S`/`P` IDs or text explanations) | Illustrated on `lapses-manual.pdf` / `manual.png` | ⚠️ Panel drawing with boxed labels (`Shimmer`, `Feedback`, `Delay`, `Distortion`, `Filter`, `Mod`, `Link`, `Voice 1–7`) |
 | **Nuut** | [`nuut/Nuut-Manual-v0.2.pdf`](./nuut/Nuut-Manual-v0.2.pdf) (3 pp.) | ✅ Full 3-page illustrated PDF: Sound, Crystals, 2nd Layer, Planets/Pads pitch table (432 Hz), Sky & Evolution, Aspects/Chords, Bootloader flashing | ✅ Complete `S`/`P` mapping across PDF, README, and interactive Web UI | Shown on p. 1 of `Nuut-Manual-v0.2.pdf` + `touch_nuut.png` + Web UI (`nuut-web1.png`, `nuut-web2.png`) | ✅ Illustrated dark celestial panel in PDF & interactive web UI screenshots (with live `S`/`P` control tooltips & zodiac wheel) |
-| **Glór na Sí** | [`glor-na-si/Glor-na-Si-Quick-Manual.pdf`](./glor-na-si/Glor-na-Si-Quick-Manual.pdf) (1 p.) | ✅ Full 1-page quick manual: annotated board photo + "Three Sound Layers" table (`Drum`, `Voice`, `Material`) + "First Play" & "Erase a Sequence" | ✅ Board photo + web concept UI map `S30–S37`, `P00–P11` across all layers (`Voice`, `Drum`, `Material`) | [`glor-na-si-concept-dark.jpg`](./glor-na-si/glor-na-si-concept-dark.jpg), [`glor-na-si-concept-light.jpg`](./glor-na-si/glor-na-si-concept-light.jpg) | ⚠️ Early interactive web/concept UI designs (Dark & Light themes with Newgrange section/plan & K1 Entrance Stone carvings); no physical faceplate cut file yet |
+| **Glór na Sí** | [Quick Manual PDF](https://squarewave-studio.github.io/glor-na-si/Glor-na-Si-Quick-Manual.pdf) (1 p.) + [Hardware Manual](https://squarewave-studio.github.io/glor-na-si/manual.html#hardware) | ✅ 1-page quick manual + full online hardware manual + interactive [Browser Demo & Guided Tour](https://squarewave-studio.github.io/glor-na-si/) | ✅ Full `S30–S37`, `S07–S10`, `P00–P11` tables in `docs/MANUAL.md`, clickable board diagram & quick manual | [`glor-na-si-concept-dark.jpg`](./glor-na-si/glor-na-si-concept-dark.jpg), [`glor-na-si-concept-light.jpg`](./glor-na-si/glor-na-si-concept-light.jpg) | ⚠️ Live interactive web UI & concept designs (Dark & Light themes with Newgrange section/plan & K1 Entrance Stone carvings); no physical faceplate cut file yet |
 | **TouchTape** | [`touchtape/touchtape_notion.md`](./touchtape/touchtape_notion.md) | ✅ Markdown manual with Knobs, Faders, Switches, Pads, 2nd layer (`P01 + S35`), LED, and "How to play it" tip | ✅ Full markdown tables for Knobs (`S30–S35`), Faders (`S36–S37`), Switches (`S07–S10`), Pads (`P01–P11`) | None yet ([`touchtape/image.png`](./touchtape/image.png) is standard `simple-touch-labels` photo) | ❌ No custom faceplate artwork yet |
 | **Ceres** | [`ceres/README.md`](./ceres/README.md) (partial; `## MANUAL` commented out) | ⚠️ Only basic control list visible in README; detailed sections (*Trill Voice*, *Morphing*, *Modulation*, *Fractalize*, *Ascend*) are commented out in HTML | ✅ Bullet list maps `S07–S10`, `S30–S37`, `P00–P11` (uses `touch.jpeg` reference image) | None yet (*"Faceplate coming soon..."*) | ❌ No custom faceplate artwork yet |
 | **Touch PING** | [`touch-ping/TOUCH_PING_MANUAL.pdf`](./touch-ping/TOUCH_PING_MANUAL.pdf) (1 p.) | ✅ Full 1-page PDF manual: custom panel layout on left + complete control descriptions (*Sound Parameters*, *Sequencing & Rhythm*, *Performance*) on right | ✅ Complete `S30–S37`, `S07–S10`, `P00–P11` mapping (`P02` Shift marked TBD) | Embedded on left half of `TOUCH_PING_MANUAL.pdf` | ⚠️ Clean pink/black vector faceplate artwork embedded in PDF manual (no standalone SVG/PDF cut file) |
@@ -62,8 +62,8 @@ Currently, [`Synthux-Academy/residency-2026`](https://github.com/Synthux-Academy
 1. **Strict Root Repository URL (`repo`):**
    - `project.schema.json` requires `repo` to match `^https://(github\.com|codeberg\.org)/[A-Za-z0-9._-]+/[A-Za-z0-9._-]+$` (no subpaths like `/tree/main/glor-na-si`) and enforces **unique `(repo, platform)` pairs** across `projects/*.json`.
    - **Impact:**
-     - **5 projects are ready now:** **Clessidra**, **TouchBends**, **Lapses**, **Nuut**, and **Ceres** already have their own public GitHub repositories.
-     - **3 projects need a dedicated repo URL:** **Glór na Sí**, **TouchTape**, and **Touch PING** cannot point to subfolders of `Synthux-Academy/residency-2026` under the current schema. Either the creators publish their own GitHub/Codeberg repos, Synthux hosts individual repos (`Synthux-Academy/glor-na-si`, etc.), or `project.schema.json` is relaxed to allow repository subpaths.
+     - **6 projects are ready now:** **Clessidra**, **TouchBends**, **Lapses**, **Nuut**, **Glór na Sí**, and **Ceres** already have their own public GitHub repositories.
+     - **2 projects need a dedicated repo URL:** **TouchTape** and **Touch PING** cannot point to subfolders of `Synthux-Academy/residency-2026` under the current schema. Either the creators publish their own GitHub/Codeberg repos, Synthux hosts individual repos (`Synthux-Academy/touchtape`, etc.), or `project.schema.json` is relaxed to allow repository subpaths.
 2. **One-Line Description (`<= 200` chars, no newlines):**
    - Each `projects/<id>.json` requires a concise single-line summary up to 200 characters.
 
@@ -72,13 +72,13 @@ Residency instruments are a category of their own: they are developed in a mento
 
 1. **Option 1 — Maintainer-Controlled Overlay File (Zero Schema Change, Recommended):**
    - `community-instruments/README.md` already notes under *Future extensions*: *"Maintainer-controlled data such as a `verified` tier or firmware hashes is intentionally not in contributor-edited files. When introduced, it will live separately (e.g. a `verified.json` owned via CODEOWNERS)."*
-   - We can add a maintainer-owned `programs.json` (or `residency.json`) in `community-instruments` that maps project IDs (`"clessidra"`, `"touchbends"`, `"lapses"`, `"nuut"`, `"ceres"`, etc.) to `{ "program": "Residency 2026", "cohort": 2, "showcase_url": "https://synthux-academy.github.io/residency-2026/" }`.
+   - We can add a maintainer-owned `programs.json` (or `residency.json`) in `community-instruments` that maps project IDs (`"clessidra"`, `"touchbends"`, `"lapses"`, `"nuut"`, `"glor-na-si"`, `"ceres"`, etc.) to `{ "program": "Residency 2026", "cohort": 2, "showcase_url": "https://synthux-academy.github.io/residency-2026/" }`.
    - `scripts/build-site.mjs` can then render a **"Residency 2026"** badge and a filter toggle on the directory site without altering `project.schema.json`.
 2. **Option 2 — Optional Schema Property (`program` or `tags`):**
    - Add an optional `"program": "residency-2026"` field to `schema/project.schema.json` so entries stay backward-compatible while allowing the site builder and `dist/projects.json` consumers to filter by residency cohort.
 
 <details>
-<summary>Pre-Drafted <code>projects/&lt;id&gt;.json</code> Entries for the 5 Ready GitHub Projects (Schema v1 Valid)</summary>
+<summary>Pre-Drafted <code>projects/&lt;id&gt;.json</code> Entries for the 6 Ready GitHub Projects (Schema v1 Valid)</summary>
 
 **`projects/clessidra.json`**
 ```json
@@ -140,6 +140,22 @@ Residency instruments are a category of their own: they are developed in a mento
     "url": "https://ametistawaves.com/nuut"
   },
   "repo": "https://github.com/elaviolet/nuut",
+  "platform": "touch"
+}
+```
+
+**`projects/glor-na-si.json`**
+```json
+{
+  "schema_version": 1,
+  "id": "glor-na-si",
+  "name": "Glór na Sí",
+  "description": "A Simple Touch spatial voice, drum, and material looper inspired by the passage and chamber acoustics of Newgrange.",
+  "author": {
+    "name": "Joe Holland (SquareWave Studio)",
+    "url": "https://squarewave-studio.github.io/glor-na-si/"
+  },
+  "repo": "https://github.com/squarewave-studio/glor-na-si",
   "platform": "touch"
 }
 ```
@@ -421,11 +437,14 @@ Glór na Sí is a Simple Touch instrument inspired by the passage and chamber at
 
 ### Firmware
 
-- [`GlorNaSi-v08-p11-build30.bin` (Archived in Repo)](./glor-na-si/GlorNaSi-v08-p11-build30.bin)
+- [Direct Download (`GlorNaSi-v08-percussion-motion-build33.bin`)](https://github.com/squarewave-studio/glor-na-si/releases/download/v0.8.0/GlorNaSi-v08-percussion-motion-build33.bin)
+- [All Releases](https://github.com/squarewave-studio/glor-na-si/releases)
+- [GitHub Repository](https://github.com/squarewave-studio/glor-na-si) *(License: MIT)*
 
 ### Manual / Faceplate / Website
 
-- [`Glor-na-Si-Quick-Manual.pdf` (Archived in Repo)](./glor-na-si/Glor-na-Si-Quick-Manual.pdf)
+- [Quick Manual (PDF)](https://squarewave-studio.github.io/glor-na-si/Glor-na-Si-Quick-Manual.pdf)
+- [Browser Demo & Guided Tour](https://squarewave-studio.github.io/glor-na-si/)
 - Early concept UI designs: [`glor-na-si-concept-dark.jpg`](./glor-na-si/glor-na-si-concept-dark.jpg) (Dark theme, Newgrange Section view) & [`glor-na-si-concept-light.jpg`](./glor-na-si/glor-na-si-concept-light.jpg) (Light theme, Newgrange Plan view)
 
 ### Video
@@ -438,7 +457,9 @@ Glór na Sí is a Simple Touch instrument inspired by the passage and chamber at
 
 ### Archived Files in [`glor-na-si/`](./glor-na-si/)
 
-- [`GlorNaSi-v08-p11-build30.bin`](./glor-na-si/GlorNaSi-v08-p11-build30.bin)
+- [`GlorNaSi-v08-percussion-motion-build33.bin`](./glor-na-si/GlorNaSi-v08-percussion-motion-build33.bin)
+- [`README.md`](./glor-na-si/README.md)
+- [`MANUAL.md`](./glor-na-si/MANUAL.md)
 - [`Glor-na-Si-Quick-Manual.pdf`](./glor-na-si/Glor-na-Si-Quick-Manual.pdf)
 - [`glor-na-si-concept-dark.jpg`](./glor-na-si/glor-na-si-concept-dark.jpg)
 - [`glor-na-si-concept-light.jpg`](./glor-na-si/glor-na-si-concept-light.jpg)
