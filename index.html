@@ -18,6 +18,9 @@
   <meta name="twitter:image" content="https://synthux-academy.github.io/residency-2026/social-preview.png" />
   <link rel="stylesheet" href="https://use.typekit.net/sya2lhc.css" />
   <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+  <script src="vendor/webdfu/dfu.js"></script>
+  <script src="vendor/webdfu/dfuse.js"></script>
+  <script src="flash.js"></script>
   <style>
     :root {
       --bg: #000000;
@@ -155,6 +158,24 @@
       background-color: var(--cream);
       border-color: var(--cream);
       text-decoration: none;
+    }
+
+    .btn-outline:disabled,
+    .btn-solid:disabled {
+      opacity: 0.45;
+      cursor: not-allowed;
+    }
+
+    .btn-outline:disabled:hover {
+      color: var(--text);
+      background: transparent;
+      border-color: var(--text);
+    }
+
+    .btn-solid:disabled:hover {
+      color: var(--dark-text);
+      background-color: var(--text);
+      border-color: var(--text);
     }
 
     /* Page layout matching .firmware-module__page & .container */
@@ -409,17 +430,10 @@
       text-decoration: none;
     }
 
-    /* Highlight direct .bin download buttons */
-    .resource-list li a[href$=".bin"] {
-      color: var(--dark-text);
-      background-color: var(--text);
-      border-color: var(--text);
-      text-transform: uppercase;
-    }
-
-    .resource-list li a[href$=".bin"]:hover {
-      background-color: var(--cream);
-      border-color: var(--cream);
+    /* Direct .bin download button sits beside the primary Upload to device button */
+    .resource-list li .btn-flash {
+      padding: 6px 11px 7px;
+      font-size: 12px;
     }
 
     .resource-list li a code {
@@ -428,6 +442,166 @@
       border: none;
       padding: 0;
       font-size: inherit !important;
+    }
+
+    /* Firmware uploader modal */
+    dialog.flash {
+      --ok: #3fb97a;
+      --warn: #ff8a78;
+      background: var(--panel);
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 24px 28px;
+      width: min(100% - 32px, 760px);
+      max-height: calc(100vh - 32px);
+      overflow-y: auto;
+      box-shadow: 0 24px 64px rgba(0, 0, 0, 0.78);
+    }
+
+    dialog.flash::backdrop {
+      background: rgba(0, 0, 0, 0.75);
+      backdrop-filter: blur(4px);
+    }
+
+    dialog.flash .modal {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    dialog.flash .mhead {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      border-bottom: 2px solid var(--border);
+      padding-bottom: 14px;
+      font-size: 18px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.02em;
+    }
+
+    dialog.flash .flash-hint {
+      margin: 0;
+      max-width: none;
+      font-size: 13.5px;
+      line-height: 1.5;
+      color: var(--muted);
+    }
+
+    dialog.flash .flash-warn {
+      color: var(--warn);
+    }
+
+    dialog.flash select,
+    dialog.flash input[type="file"] {
+      width: 100%;
+      font-family: inherit;
+      font-size: 14px;
+      color: var(--text);
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 8px 10px;
+    }
+
+    dialog.flash select:focus-visible,
+    dialog.flash input[type="file"]:focus-visible,
+    dialog.flash button:focus-visible {
+      outline: 2px solid var(--cream);
+      outline-offset: 2px;
+    }
+
+    dialog.flash details summary {
+      cursor: pointer;
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--cream);
+    }
+
+    dialog.flash details > input[type="file"] {
+      margin-top: 8px;
+    }
+
+    dialog.flash .flash-notice {
+      background: var(--panel-alt);
+      border: 1px solid var(--cream);
+      border-left: 4px solid var(--cream);
+      border-radius: 6px;
+      padding: 14px 16px;
+      font-size: 14px;
+      line-height: 1.55;
+    }
+
+    dialog.flash .flash-notice[hidden] {
+      display: none;
+    }
+
+    dialog.flash .flash-notice.warn {
+      border-color: var(--warn);
+    }
+
+    dialog.flash .flash-notice p {
+      margin: 0 0 8px;
+      max-width: none;
+    }
+
+    dialog.flash .flash-notice > :last-child {
+      margin-bottom: 0;
+    }
+
+    dialog.flash ol {
+      margin: 8px 0;
+      padding-left: 1.4em;
+    }
+
+    dialog.flash li {
+      margin: 0.35em 0;
+    }
+
+    dialog.flash li.done {
+      color: var(--muted);
+    }
+
+    dialog.flash li.done::marker {
+      content: "✓ ";
+      color: var(--ok);
+      font-weight: 700;
+    }
+
+    dialog.flash .flashgo {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 10px 12px;
+    }
+
+    dialog.flash .flashgo progress {
+      flex: 1 1 160px;
+      min-width: 120px;
+      height: 10px;
+      accent-color: var(--cream);
+    }
+
+    dialog.flash .flash-status {
+      flex: 1 1 100%;
+      font-size: 13.5px;
+      color: var(--muted);
+    }
+
+    dialog.flash .flash-status:empty {
+      display: none;
+    }
+
+    dialog.flash .flash-status.err {
+      color: var(--warn);
+    }
+
+    dialog.flash .flash-status.ok {
+      color: var(--ok);
+      font-weight: 700;
     }
 
     /* Responsive 16:9 YouTube Embed */
@@ -481,7 +655,7 @@
         <span class="brand-eyebrow">Residency 2026</span>
       </a>
       <div class="nav-actions">
-        <a class="btn-solid desktop-only" href="https://flash.daisy.audio/" target="_blank" rel="noopener">Daisy Web Flasher ↗</a>
+        <button type="button" class="btn-solid" id="headerFlashBtn" title="Checks a firmware .bin and flashes it over USB">Upload to device</button>
         <a class="btn-outline" href="https://www.synthux.academy/firmware" target="_blank" rel="noopener">Synthux Firmware ↗</a>
         <a class="btn-outline" href="https://github.com/Synthux-Academy/residency-2026" target="_blank" rel="noopener">GitHub Repo ↗</a>
       </div>
@@ -490,7 +664,7 @@
 
   <div class="page-wrap">
     <div class="banner">
-      <span><strong>Simple Touch 2 Residency Firmwares</strong> — Download a <code>.bin</code> file below and flash it directly in Chrome or Edge using the <a href="https://flash.daisy.audio/" target="_blank" rel="noopener">Daisy Web Programmer</a>.</span>
+      <span><strong>Simple Touch 2 Residency Firmwares.</strong> Select <strong>Upload to device</strong> on any instrument to check its flash type and upload it in Chrome or Edge, or download a <code>.bin</code> file for the <a href="https://flash.daisy.audio/" target="_blank" rel="noopener">Daisy Web Programmer</a>.</span>
     </div>
 
     <main id="content">
@@ -501,6 +675,19 @@
   </div>
 
   <script>
+    const LOCAL_BIN_FILES = {
+      'clessidra.bin': 'clessidra/clessidra.bin',
+      'touchbends.bin': 'touchbends/touchbends.bin',
+      'lapses.bin': 'lapses/lapses.bin',
+      'nuut.bin': 'nuut/nuut.bin',
+      'glornasi-v08-percussion-motion-build33.bin': 'glor-na-si/GlorNaSi-v08-percussion-motion-build33.bin',
+      'touch_tape_v0.9.3.bin': 'touchtape/touch_tape_v0.9.3.bin',
+      'ceres.bin': 'ceres/Ceres.bin',
+      'touch_ping_v1.bin': 'touch-ping/touch_ping_v1.bin',
+    };
+
+    const residencyFirmwares = [];
+
     function slugify(text) {
       return text
         .toLowerCase()
@@ -606,6 +793,33 @@
                   child.textContent = child.textContent.replace(/·/g, '').trim();
                 }
               });
+
+              const binLink = li.querySelector('a[href$=".bin"]');
+              if (binLink) {
+                const heading = currentBox.querySelector('h2');
+                const projectName = heading ? heading.textContent.split('·')[0].trim() : '';
+                const url = binLink.getAttribute('href') || '';
+                const fname = url.split('/').pop().toLowerCase();
+                const allLinks = Array.from(li.querySelectorAll('a[href]'));
+                const releasesLink = allLinks.find(a => a !== binLink && /\/releases\/?$/i.test(a.getAttribute('href') || ''));
+                const repoLink = allLinks.find(a => /^https:\/\/github\.com\/[A-Za-z0-9._-]+\/[A-Za-z0-9._-]+\/?$/i.test(a.getAttribute('href') || ''));
+                const fwEntry = {
+                  name: projectName,
+                  url,
+                  repo: repoLink ? repoLink.getAttribute('href') : '',
+                  releasesUrl: releasesLink ? releasesLink.getAttribute('href') : '',
+                  localFile: LOCAL_BIN_FILES[fname] || '',
+                };
+                residencyFirmwares.push(fwEntry);
+
+                const flashBtn = document.createElement('button');
+                flashBtn.type = 'button';
+                flashBtn.className = 'btn-solid btn-flash';
+                flashBtn.title = 'Checks the .bin and flashes it over USB';
+                flashBtn.textContent = 'Upload to device';
+                flashBtn.addEventListener('click', () => openFlash(fwEntry));
+                binLink.before(flashBtn);
+              }
             });
           }
         }
@@ -637,6 +851,10 @@
         main.innerHTML = `<div class="content-box"><p>Could not load <code>article.md</code>: ${err.message}</p></div>`;
       }
     }
+
+    document.getElementById('headerFlashBtn').addEventListener('click', () => {
+      openFlash({ list: residencyFirmwares });
+    });
 
     loadArticle();
   </script>
