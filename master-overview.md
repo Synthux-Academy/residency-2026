@@ -18,7 +18,7 @@
 | **Nuut** | Daniela Bevilacqua (Elaviolet) | ✅ 40w / 2s | ✅ Public (GitHub Release) | ✅ | ✅ Public ([PDF Manual](https://ametistawaves.com/nuut/Nuut-Manual-v0.2.pdf), [Website & Live Playable Demo](https://ametistawaves.com/nuut)) | ✅ | ✅ | **Ready** |
 | **Glór na Sí** | Joe Holland (SquareWave Studio) | ✅ 66w / 4s | ✅ Public (GitHub Release) | ✅ | ✅ Public ([Quick Manual PDF](https://squarewave-studio.github.io/glor-na-si/Glor-na-Si-Quick-Manual.pdf), [Browser Demo & Guided Tour](https://squarewave-studio.github.io/glor-na-si/)) | ✅ | ✅ | **Ready** |
 | **TouchTape** | Mykyta Loginov | ✅ 65w / 4s | ✅ Public (GitHub Release) | ✅ | ✅ Public (GitHub README with controls tables) | ✅ | ✅ | **Ready** |
-| **Ceres** | Chris Ades (Volt Arcana) | ✅ 51w / 2s | ✅ Public (GitHub Release) | ✅ | ⚠️ GitHub README only (Faceplate coming soon) | ✅ | ❌ | Add Discord link |
+| **Ceres** | Chris Ades (Volt Arcana) | ✅ 51w / 2s | ✅ Public (GitHub Release) | ✅ | ⚠️ GitHub README only (Faceplate coming soon) | ✅ | ✅ | **Ready** |
 | **Touch PING** | Hudson Kwantes | ✅ 31w / 2s | ✅ Public (GitHub Release) | ✅ | ✅ Public (GitHub README controls tables) + [`touch-ping/TOUCH_PING_MANUAL.pdf`](./touch-ping/TOUCH_PING_MANUAL.pdf) (faceplate + manual, this repo only) | ✅ | ✅ | **Ready** |
 
 ---
@@ -580,7 +580,7 @@ Ceres is a polytrillic synthesizer where you summon alternating tones that morph
 
 ### Discord post
 
-- *(Pending Discord thread link)*
+- [Discord Thread](https://discord.com/channels/802197755442626590/1579610430794629120)
 
 ### Archived Files in [`ceres/`](./ceres/)
 

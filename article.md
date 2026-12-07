@@ -118,6 +118,7 @@ Ceres is a polytrillic synthesizer where you summon alternating tones that morph
 
 - **Firmware:** [Direct Download (`Ceres.bin`)](https://github.com/chrisades/Ceres/releases/latest/download/Ceres.bin) · [All Releases](https://github.com/chrisades/Ceres/releases) · [GitHub](https://github.com/chrisades/Ceres)
 - **Manual & Faceplate:** [Controls & Documentation (GitHub README)](https://github.com/chrisades/Ceres#readme) *(Faceplate coming soon)*
+- **Discord:** [Discord Thread](https://discord.com/channels/802197755442626590/1579610430794629120)
 - **Video:** [Watch on YouTube](https://www.youtube.com/watch?v=DTg8Pl2peVQ)
 
 https://www.youtube.com/watch?v=DTg8Pl2peVQ
