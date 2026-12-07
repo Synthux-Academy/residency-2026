@@ -14,12 +14,12 @@
 | :--- | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :--- |
 | **Clessidra** | Francesco Di Maggio | ✅ 65w / 4s | ✅ Public (GitHub Release) | ✅ | ✅ Public (PDF, PNG/SVG faceplate, Live Demo, Feedback) | ✅ | ✅ | **Ready** |
 | **TouchBends** | Vincent Maurer | ✅ 71w / 4s *(+18w beta note)* | ✅ Public (GitHub Release) | ✅ | ✅ Public (GitHub README manual, SVG faceplate, JPG layout) | ✅ | ✅ | **Ready** |
-| **Lapses** | Ben Hoang | ⚠️ 16w / 1s *(too short)* | ✅ Public (GitHub `/raw/` link) | ✅ | ✅ Public (`manual.png` in creator repo + `lapses/lapses-manual.pdf` in this repo) | ✅ | ✅ | Expand description (≥2 sentences) |
+| **Lapses** | Ben Hoang | ⚠️ 16w / 1s *(too short)* | ✅ Public (GitHub Release) | ✅ | ✅ Public (`manual.png` in creator repo + `lapses/lapses-manual.pdf` in this repo) | ✅ | ✅ | Expand description (≥2 sentences) |
 | **Nuut** | Daniela Bevilacqua (Elaviolet) | ✅ 40w / 2s | ✅ Public (GitHub Release) | ✅ | ✅ Public ([PDF Manual](https://ametistawaves.com/nuut/Nuut-Manual-v0.2.pdf), [Website & Live Playable Demo](https://ametistawaves.com/nuut)) | ✅ | ✅ | **Ready** |
 | **Glór na Sí** | Joe Holland (SquareWave Studio) | ✅ 66w / 4s | ✅ Public (GitHub Release) | ✅ | ✅ Public ([Quick Manual PDF](https://squarewave-studio.github.io/glor-na-si/Glor-na-Si-Quick-Manual.pdf), [Browser Demo & Guided Tour](https://squarewave-studio.github.io/glor-na-si/)) | ✅ | ✅ | **Ready** |
-| **TouchTape** | Mykyta Loginov | ✅ 65w / 4s | ✅ Hosted in [`touchtape/`](./touchtape/) | ❌ | ✅ Hosted in [`touchtape/`](./touchtape/) (`touchtape_notion.md` + `image.png`) | ✅ | ✅ | **Ready via this repo** (until creator makes a GitHub repo) |
+| **TouchTape** | Mykyta Loginov | ✅ 65w / 4s | ✅ Public (GitHub Release) | ✅ | ✅ Public (GitHub README with controls tables) | ✅ | ✅ | **Ready** |
 | **Ceres** | Chris Ades (Volt Arcana) | ✅ 51w / 2s | ✅ Public (GitHub Release) | ✅ | ⚠️ GitHub README only (Faceplate coming soon) | ✅ | ❌ | Add Discord link |
-| **Touch PING** | Hudson Kwantes | ⚠️ 13w / 1s *(too short)* | ✅ Hosted in [`touch-ping/`](./touch-ping/) | ❌ | ✅ Hosted in [`touch-ping/`](./touch-ping/) (`TOUCH_PING_MANUAL.pdf` — faceplate + manual) | ✅ | ❌ | Expand description (≥2 sentences); add Discord link |
+| **Touch PING** | Hudson Kwantes | ✅ 31w / 2s | ✅ Public (GitHub Release) | ✅ | ✅ Public (GitHub README controls tables) + [`touch-ping/TOUCH_PING_MANUAL.pdf`](./touch-ping/TOUCH_PING_MANUAL.pdf) (faceplate + manual, this repo only) | ✅ | ✅ | **Ready** |
 
 ---
 
@@ -29,13 +29,13 @@
 | Project | GitHub Repo | License | GitHub Release (`.bin`) | Source Code | README: Description | README: Controls Table | README: Image | README: Video Link | README: Custom Manual / Website | [`community-instruments`](https://github.com/Synthux-Academy/community-instruments) To-Do | GitHub Action Needed |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :--- |
 | **Clessidra** | [Repo](https://github.com/francesco-di-maggio/clessidra) | ✅ **MIT** | ✅ (`v0.3.3`) | ✅ | ✅ | ✅ (Markdown table w/ `S`/`P` IDs) | ✅ (`faceplate/clessidra-faceplate.png`) | ✅ | ✅ (Website, PDF, Feedback) | ⏳ **Ready to add** (`projects/clessidra.json`) | Complete |
-| **TouchBends** | [Repo](https://github.com/vincentltm/TouchBends/) | ✅ **MIT** | ✅ (`v0.9.1`) | ✅ | ✅ | ⚠️ (Bullet lists + ASCII pad map; no `S`/`P` table) | ✅ (`touchbends_layout.jpg`) | ✅ | ✅ (Full manual in README + tech ref) | ⏳ **Ready to add** (`projects/touchbends.json`) | Optional: add `S`/`P` hardware IDs to controls list/table |
-| **Lapses** | [Repo](https://github.com/Oran2009/lapses) | ❌ **None** | ⚠️ (No Release; `lapses.bin` in `main`) | ✅ (`firmware/`) | ⚠️ (1-line subtitle only) | ❌ (Only embedded `manual.png` image) | ✅ (`manual.png`) | ✅ | ⚠️ (`manual.png` in repo; `lapses-manual.pdf` in this repo) | ⚠️ **Passes schema, warns on no Release** (`projects/lapses.json`) | Add `LICENSE`; publish a GitHub Release; add text description & controls table to README |
-| **Nuut** | [Repo](https://github.com/elaviolet/nuut) | ✅ **MIT** *(+LGPL DaisySP note)* | ✅ (`v.0.3` — QSPI bootloader) | ✅ | ✅ | ⚠️ (Lists w/ `S`/`P` IDs + tables for 2nd layer/events/MIDI) | ✅ (`touch_nuut.png`) | ❌ | ✅ ([PDF Manual](https://ametistawaves.com/nuut/Nuut-Manual-v0.2.pdf) + [Web App](https://ametistawaves.com/nuut/)) | ⏳ **Ready to add** (`projects/nuut.json`) | Add YouTube video link to README; optionally convert main controls list to markdown table |
+| **TouchBends** | [Repo](https://github.com/vincentltm/TouchBends/) | ✅ **MIT** | ✅ (`v0.9.1`) | ✅ | ✅ | ✅ (Bullet lists w/ `S`/`P` IDs + pad table) | ✅ (`touchbends_layout.jpg`) | ✅ | ✅ (Full manual in README + tech ref) | ⏳ **Ready to add** (`projects/touchbends.json`) | Complete |
+| **Lapses** | [Repo](https://github.com/Oran2009/lapses) | ✅ **MIT** | ✅ (`v0.1`) | ✅ (`firmware/`) | ⚠️ (1-line subtitle only) | ❌ (Only embedded `manual.png` image) | ✅ (`manual.png`) | ✅ | ⚠️ (`manual.png` in repo; `lapses-manual.pdf` in this repo) | ⏳ **Ready to add** (`projects/lapses.json`) | Add text description & controls table to README |
+| **Nuut** | [Repo](https://github.com/elaviolet/nuut) | ✅ **MIT** *(+LGPL DaisySP note)* | ✅ (`v.0.3` — QSPI bootloader) | ✅ | ✅ | ⚠️ (Lists w/ `S`/`P` IDs + tables for 2nd layer/events/MIDI) | ✅ (`touch_nuut.png`) | ✅ | ✅ ([PDF Manual](https://ametistawaves.com/nuut/Nuut-Manual-v0.2.pdf) + [Web App](https://ametistawaves.com/nuut/)) | ⏳ **Ready to add** (`projects/nuut.json`) | Optional: convert main controls list to markdown table |
 | **Glór na Sí** | [Repo](https://github.com/squarewave-studio/glor-na-si) | ✅ **MIT** | ✅ (`v0.8.0` pre-release; `v0.6` latest) | ✅ | ✅ | ⚠️ (In `docs/MANUAL.md` w/ `S`/`P` tables, not in README) | ❌ (`touch.jpeg` in repo, not in README) | ✅ | ✅ ([Quick Manual PDF](https://squarewave-studio.github.io/glor-na-si/Glor-na-Si-Quick-Manual.pdf) + [Browser Demo](https://squarewave-studio.github.io/glor-na-si/)) | ⏳ **Ready to add** (`projects/glor-na-si.json`) | Optional: embed `touch.jpeg` and summary controls table in README |
-| **TouchTape** | ❌ | ❌ | ❌ | ❌ | *(Drafted in `touchtape_notion.md`)* | *(Drafted in `touchtape_notion.md` w/ `S`/`P` tables)* | *(Has `image.png`)* | *(In Notion doc)* | ❌ | ❌ **Blocked** (needs dedicated repo URL) | `touchtape_notion.md` is already formatted as a complete GitHub README — just needs a repo & license! |
+| **TouchTape** | [Repo](https://github.com/NikitaLoginov/touch_tape) | ✅ **MIT** | ✅ (`v0.9.4`) | ✅ | ✅ | ✅ (Markdown tables w/ `S`/`P` IDs) | ✅ (`touch.jpeg`) | ✅ | ✅ (Full manual in README, Discord link) | ⏳ **Ready to add** (`projects/touchtape.json`) | Complete |
 | **Ceres** | [Repo](https://github.com/chrisades/Ceres) | ✅ **GPL-3.0** | ✅ (`v0.4`) | ✅ | ✅ | ⚠️ (Bullet lists w/ `S`/`P` IDs, not a table) | ✅ (`touch.jpeg`) | ✅ | ❌ (`## MANUAL` section is commented out in HTML) | ⏳ **Ready to add** (`projects/ceres.json`) | Uncomment/finish manual in README; optionally format controls list as a table |
-| **Touch PING** | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ **Blocked** (needs dedicated repo URL) | Create dedicated GitHub/Codeberg repo |
+| **Touch PING** | [Repo](https://github.com/hudsonkwantes/TouchPing) | ✅ **MIT** | ✅ (`v1.0`) | ✅ (`touchping/`) | ✅ | ✅ (Markdown tables w/ `S`/`P` IDs) | ❌ (`assets/touch.jpeg` in repo, not in README) | ❌ | ⚠️ (`TOUCH_PING_MANUAL.pdf` only in this repo) | ⏳ **Ready to add** (`projects/touch-ping.json`) | Optional: add the video link, `assets/touch.jpeg` and the PDF manual to the repo |
 
 ---
 
@@ -44,13 +44,13 @@
 | Project | Custom Manual File | Manual Depth & Format | Controls Table / `S` & `P` Mapping | Faceplate Design File | Faceplate / Visual Status |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | **Clessidra** | [`clessidra/clessidra-manual.pdf`](./clessidra/clessidra-manual.pdf) (2 pp.) | ✅ Full 2-page PDF: annotated board diagram + Faders/Knobs, Pads/Switches, "To Play" recipes, LED table | ✅ Complete `S`/`P` mapping in both PDF and README markdown table | `clessidra-faceplate.png` / `.pdf` / `-print.pdf` / `.svg` | ✅ Print-ready vector faceplate (black & gold hourglass design) |
-| **TouchBends** | [`touchbends/README.md`](./touchbends/README.md) + [`technical_reference.md`](./touchbends/technical_reference.md) | ✅ Extensive playing guide ("Exploring the Bends" 1–6, power rail, controls) + technical DSP reference | ⚠️ Uses functional names (`AMP`, `FLT`, `MIX`, `CLK`, `DLY`, `FBK`, `OSC`, `VCC`) without `S30`/`P00` numbers | [`touchbends/touchbends_faceplate.svg`](./touchbends/touchbends_faceplate.svg) + [`touchbends_layout.jpg`](./touchbends/touchbends_layout.jpg) | ✅ Vector SVG faceplate + hand-drawn circuit flow layout diagram |
+| **TouchBends** | [`touchbends/README.md`](./touchbends/README.md) + [`technical_reference.md`](./touchbends/technical_reference.md) | ✅ Extensive playing guide ("Exploring the Bends" 1–6, power rail, controls) + technical DSP reference | ✅ Functional names (`AMP`, `FLT`, `MIX`, `CLK`, `DLY`, `FBK`, `OSC`, `VCC`) with `S30–S37` / `P00–P11` numbers and a pad table | [`touchbends/touchbends_faceplate.svg`](./touchbends/touchbends_faceplate.svg) + [`touchbends_layout.jpg`](./touchbends/touchbends_layout.jpg) | ✅ Vector SVG faceplate + hand-drawn circuit flow layout diagram |
 | **Lapses** | [`lapses/lapses-manual.pdf`](./lapses/lapses-manual.pdf) (1 p.) & [`manual.png`](./lapses/manual.png) | ⚠️ 1-page visual panel diagram only (identical in PDF and PNG); no explanatory text for how controls/modes work | ⚠️ Visual placement on panel drawing only (no `S`/`P` IDs or text explanations) | Illustrated on `lapses-manual.pdf` / `manual.png` | ⚠️ Panel drawing with boxed labels (`Shimmer`, `Feedback`, `Delay`, `Distortion`, `Filter`, `Mod`, `Link`, `Voice 1–7`) |
 | **Nuut** | [`nuut/Nuut-Manual-v0.2.pdf`](./nuut/Nuut-Manual-v0.2.pdf) (3 pp.) | ✅ Full 3-page illustrated PDF: Sound, Crystals, 2nd Layer, Planets/Pads pitch table (432 Hz), Sky & Evolution, Aspects/Chords, Bootloader flashing | ✅ Complete `S`/`P` mapping across PDF, README, and interactive Web UI | Shown on p. 1 of `Nuut-Manual-v0.2.pdf` + `touch_nuut.png` + Web UI (`nuut-web1.png`, `nuut-web2.png`) | ✅ Illustrated dark celestial panel in PDF & interactive web UI screenshots (with live `S`/`P` control tooltips & zodiac wheel) |
 | **Glór na Sí** | [Quick Manual PDF](https://squarewave-studio.github.io/glor-na-si/Glor-na-Si-Quick-Manual.pdf) (1 p.) + [Hardware Manual](https://squarewave-studio.github.io/glor-na-si/manual.html#hardware) | ✅ 1-page quick manual + full online hardware manual + interactive [Browser Demo & Guided Tour](https://squarewave-studio.github.io/glor-na-si/) | ✅ Full `S30–S37`, `S07–S10`, `P00–P11` tables in `docs/MANUAL.md`, clickable board diagram & quick manual | [`glor-na-si-concept-dark.jpg`](./glor-na-si/glor-na-si-concept-dark.jpg), [`glor-na-si-concept-light.jpg`](./glor-na-si/glor-na-si-concept-light.jpg) | ⚠️ Live interactive web UI & concept designs (Dark & Light themes with Newgrange section/plan & K1 Entrance Stone carvings); no physical faceplate cut file yet |
-| **TouchTape** | [`touchtape/touchtape_notion.md`](./touchtape/touchtape_notion.md) | ✅ Markdown manual with Knobs, Faders, Switches, Pads, 2nd layer (`P01 + S35`), LED, and "How to play it" tip | ✅ Full markdown tables for Knobs (`S30–S35`), Faders (`S36–S37`), Switches (`S07–S10`), Pads (`P01–P11`) | None yet ([`touchtape/image.png`](./touchtape/image.png) is standard `simple-touch-labels` photo) | ❌ No custom faceplate artwork yet |
+| **TouchTape** | [GitHub README](https://github.com/NikitaLoginov/touch_tape#readme) (copy: [`touchtape/README.md`](./touchtape/README.md)); original [`touchtape_notion.md`](./touchtape/touchtape_notion.md) | ✅ Markdown manual with Knobs, Faders, Switches, Pads, 2nd layer (`P01 + S35`), LED, and "How to play it" tip | ✅ Full markdown tables for Knobs (`S30–S35`), Faders (`S36–S37`), Switches (`S07–S10`), Pads (`P01–P11`) | None yet ([`touchtape/touch.jpeg`](./touchtape/touch.jpeg) and [`image.png`](./touchtape/image.png) are the standard Simple Touch board photo) | ❌ No custom faceplate artwork yet |
 | **Ceres** | [`ceres/README.md`](./ceres/README.md) (partial; `## MANUAL` commented out) | ⚠️ Only basic control list visible in README; detailed sections (*Trill Voice*, *Morphing*, *Modulation*, *Fractalize*, *Ascend*) are commented out in HTML | ✅ Bullet list maps `S07–S10`, `S30–S37`, `P00–P11` (uses `touch.jpeg` reference image) | None yet (*"Faceplate coming soon..."*) | ❌ No custom faceplate artwork yet |
-| **Touch PING** | [`touch-ping/TOUCH_PING_MANUAL.pdf`](./touch-ping/TOUCH_PING_MANUAL.pdf) (1 p.) | ✅ Full 1-page PDF manual: custom panel layout on left + complete control descriptions (*Sound Parameters*, *Sequencing & Rhythm*, *Performance*) on right | ✅ Complete `S30–S37`, `S07–S10`, `P00–P11` mapping (`P02` Shift marked TBD) | Embedded on left half of `TOUCH_PING_MANUAL.pdf` | ⚠️ Clean pink/black vector faceplate artwork embedded in PDF manual (no standalone SVG/PDF cut file) |
+| **Touch PING** | [`touch-ping/TOUCH_PING_MANUAL.pdf`](./touch-ping/TOUCH_PING_MANUAL.pdf) (1 p.) + [GitHub README](https://github.com/hudsonkwantes/TouchPing#readme) | ✅ Full 1-page PDF manual: custom panel layout on left + complete control descriptions (*Sound Parameters*, *Sequencing & Rhythm*, *Performance*) on right | ✅ Complete `S30–S37`, `S07–S10`, `P00–P11` mapping in PDF and README tables (`P02` Shift marked TBD) | Embedded on left half of `TOUCH_PING_MANUAL.pdf` | ⚠️ Clean pink/black vector faceplate artwork embedded in PDF manual (no standalone SVG/PDF cut file) |
 
 ---
 
@@ -62,8 +62,7 @@ Currently, [`Synthux-Academy/residency-2026`](https://github.com/Synthux-Academy
 1. **Strict Root Repository URL (`repo`):**
    - `project.schema.json` requires `repo` to match `^https://(github\.com|codeberg\.org)/[A-Za-z0-9._-]+/[A-Za-z0-9._-]+$` (no subpaths like `/tree/main/glor-na-si`) and enforces **unique `(repo, platform)` pairs** across `projects/*.json`.
    - **Impact:**
-     - **6 projects are ready now:** **Clessidra**, **TouchBends**, **Lapses**, **Nuut**, **Glór na Sí**, and **Ceres** already have their own public GitHub repositories.
-     - **2 projects need a dedicated repo URL:** **TouchTape** and **Touch PING** cannot point to subfolders of `Synthux-Academy/residency-2026` under the current schema. Either the creators publish their own GitHub/Codeberg repos, Synthux hosts individual repos (`Synthux-Academy/touchtape`, etc.), or `project.schema.json` is relaxed to allow repository subpaths.
+     - **All 8 projects are ready:** each has its own public GitHub repository with releases. **TouchTape** ([`NikitaLoginov/touch_tape`](https://github.com/NikitaLoginov/touch_tape)) and **Touch PING** ([`hudsonkwantes/TouchPing`](https://github.com/hudsonkwantes/TouchPing)) moved out of this repository's folders in December 2026.
 2. **One-Line Description (`<= 200` chars, no newlines):**
    - Each `projects/<id>.json` requires a concise single-line summary up to 200 characters.
 
@@ -368,8 +367,9 @@ A (weird) polyphonic drone synthesizer with a set of constraints that are meant 
 
 ### Firmware
 
-- [Direct Download (`lapses.bin`)](https://github.com/Oran2009/lapses/raw/main/lapses.bin)
-- [GitHub Repository](https://github.com/Oran2009/lapses) *(License: None specified)*
+- [Direct Download (`lapses.bin`)](https://github.com/Oran2009/lapses/releases/latest/download/lapses.bin)
+- [All Releases](https://github.com/Oran2009/lapses/releases)
+- [GitHub Repository](https://github.com/Oran2009/lapses) *(License: MIT)*
 
 ### Manual / Faceplate / Website
 
@@ -476,15 +476,18 @@ Touch Tape is a digital looper device that aims to give your music loops a disti
 
 ### Firmware
 
-- [`touch_tape_v0.9.3.bin` (Archived in Repo)](./touchtape/touch_tape_v0.9.3.bin) *(Download and flash with the Daisy web flasher)*
+- [Direct Download (`touch_tape_v0.9.4.bin`)](https://github.com/NikitaLoginov/touch_tape/releases/download/v0.9.4/touch_tape_v0.9.4.bin)
+- [All Releases](https://github.com/NikitaLoginov/touch_tape/releases)
+- [GitHub Repository](https://github.com/NikitaLoginov/touch_tape) *(License: MIT)*
 
 ### Manual / Faceplate / Website
 
+- [GitHub README (Manual & Controls)](https://github.com/NikitaLoginov/touch_tape#readme)
 - [`touchtape_notion.md` (Archived in Repo)](./touchtape/touchtape_notion.md)
 - [Touch Tape (Original Notion Page)](https://app.notion.com/p/Touch-Tape-416bbbef225a8098bf85cc503387424c?pvs=21)
 
 <details>
-<summary>Inline Manual & Controls (from Notion)</summary>
+<summary>Inline Manual & Controls (from Notion / README)</summary>
 
 #### Knobs
 | Knob | Function |
@@ -546,7 +549,9 @@ If you don’t want to record anything and just play with effects — press over
 
 ### Archived Files in [`touchtape/`](./touchtape/)
 
-- [`touch_tape_v0.9.3.bin`](./touchtape/touch_tape_v0.9.3.bin)
+- [`touch_tape_v0.9.4.bin`](./touchtape/touch_tape_v0.9.4.bin)
+- [`README.md`](./touchtape/README.md)
+- [`touch.jpeg`](./touchtape/touch.jpeg)
 - [`touchtape_notion.md`](./touchtape/touchtape_notion.md)
 - [`image.png`](./touchtape/image.png)
 
@@ -589,14 +594,17 @@ Ceres is a polytrillic synthesizer where you summon alternating tones that morph
 
 ### Description
 
-A filter bank designed for experimental percussion, polymetric rhythms and fun spectral processing.
+A filter bank designed for experimental percussion, polymetric rhythms and spectral processing. Seven resonant filter voices are pinged by an internal sequencer, by the voice pads, or gated against external audio.
 
 ### Firmware
 
-- [`touch_ping_v1.bin` (Archived in Repo)](./touch-ping/touch_ping_v1.bin)
+- [Direct Download (`touchping.bin`)](https://github.com/hudsonkwantes/TouchPing/releases/latest/download/touchping.bin)
+- [All Releases](https://github.com/hudsonkwantes/TouchPing/releases)
+- [GitHub Repository](https://github.com/hudsonkwantes/TouchPing) *(License: MIT)*
 
 ### Manual / Faceplate / Website
 
+- [GitHub README (Controls)](https://github.com/hudsonkwantes/TouchPing#readme)
 - [`TOUCH_PING_MANUAL.pdf` (Archived in Repo — includes Faceplate & Controls Manual)](./touch-ping/TOUCH_PING_MANUAL.pdf)
 
 ### Video
@@ -605,9 +613,10 @@ A filter bank designed for experimental percussion, polymetric rhythms and fun s
 
 ### Discord post
 
-- *(Pending Discord thread link)*
+- [Discord Thread](https://discord.com/channels/802197755442626590/1579557101456461924)
 
 ### Archived Files in [`touch-ping/`](./touch-ping/)
 
-- [`touch_ping_v1.bin`](./touch-ping/touch_ping_v1.bin)
+- [`touchping.bin`](./touch-ping/touchping.bin)
+- [`README.md`](./touch-ping/README.md)
 - [`TOUCH_PING_MANUAL.pdf`](./touch-ping/TOUCH_PING_MANUAL.pdf)

@@ -1,60 +1,85 @@
-# Touch PING
+# Touch Ping
 
-Touch PING is a percussive filter bank for the Synthux Simple Touch 2, by Hudson Kwantes.
+**Percussive filter bank** for the Synthux Touch 2 (Daisy Seed)
+By Hudson Kwantes
 
-Seven resonant filter voices, each with its own step sequencer, for experimental percussion, polymetric rhythms and spectral processing. Audio at the input can be gated through the filters.
+A filter bank designed for experimental percussion, polymetric rhythms and spectral processing. Seven resonant filter voices are pinged by an internal sequencer, by the voice pads, or gated against external audio.
 
-Made during Cohort #02 of the Synthux Residency 2026.
+---
 
-## Manual
+## 1. Sound Parameters
 
-[`TOUCH_PING_MANUAL.pdf`](TOUCH_PING_MANUAL.pdf) is a one-page manual with the faceplate layout and every control. The tables below summarise it.
+| Control | Name | Function |
+|---|---|---|
+| **S30** | FREQ | Adjusts the frequency distribution of the seven resonant voices. |
+| **S31** | MIX | Mixes internal filter pings (INT, CW) and external spectral gating (EXT, CCW). With no external audio connected, MIX attenuates the internal volume. |
+| **S32** | PING DECAY | Decay length of all resonant filter pings. CCW short plucks, CW long sustains. |
+| **S36** | CHARACTER | Distribution of modulation effects across the filters. Sweep through thumps, noise and glitches. |
 
-## Install
+## 2. Sequencing & Rhythm
 
-1. Download [`touch_ping_v1.bin`](https://github.com/Synthux-Academy/residency-2026/raw/main/touch-ping/touch_ping_v1.bin).
-2. Flash it with the [Daisy Web Programmer](https://flash.daisy.audio/) in Chrome or Edge. Step-by-step instructions are in the [repository README](../README.md#flashing-firmwares-to-simple-touch-2-daisy-seed).
+| Control | Name | Function |
+|---|---|---|
+| **S33** | TRIG REPEAT | Number of trigger repetitions within the set delay time. Range 1 to 8. |
+| **S34** | TRIG DELAY | Global delay time for trigger repetitions. Fully CCW the delay is off. Quantized to tempo: 1/32, 1/16, 1/8, 1/4. |
+| **S35** | LENGTH | Global step length of all 7 sequencers. Range 1 to 16 steps. |
+| **S37** | TILT | Distribution of step lengths across the voices' sequencers, for instant polymetric rhythms. |
 
-## Video
+## 3. Performance
 
-[Video on YouTube](https://youtu.be/0TXS0SkmjlY)
+| Control | Name | Function |
+|---|---|---|
+| **S09 / S10** | TRANSPORT | Down = STOP, Mid = PLAY, Up = RECORD (non-destructive overdubbing). |
+| **S07 / S08** | PERFORMANCE MODE | Down = hold pads to mute voices during play. Mid = no effect. Up = hold pads to unmute voices during play. |
+| **P03 – P09** | FILTER VOICES | Touch pads for the 7 filter voices. Pads play in STOP, in PLAY (performance mode Mid), and record in RECORD. |
+| **P00** | CLEAR | Hold, then touch a voice pad to erase its programmed rhythm. |
+| **P01** | RESET | Hold for 2 seconds to reset the instrument. |
+| **P02** | SHIFT | TBD. Feedback is welcome on how a shift function could help. |
+| **P10** | CLICK | Toggles the click track to aid recording. |
+| **P11** | TAP TEMPO | Sets the tempo, indicated by the LED. Range 40 to 240 BPM. |
 
-## Controls
+---
 
-### Sound
+## 4. Directory Structure
 
-| Control | Function |
-| --- | --- |
-| S30: Frequency | Frequency distribution of the seven resonant voices. |
-| S31: Mix | Blend of internal filter pings (INT) and external spectral gating (EXT). |
-| S32: Ping decay | Decay of all filter pings: CCW short plucks, CW long sustains. |
-| S36: Character (left fader) | Spread of modulation effects across the filters: thumps, noise and glitches. |
+```
+SpectralDrumV2/
+├── Makefile                      # Top-level build file (delegates to touchping/)
+├── README.md
+├── LICENSE
+├── assets/
+│   └── touch.jpeg                # Hardware PCB diagram
+├── touchping/                    # Touch Ping firmware
+│   ├── Makefile
+│   ├── main.cpp                  # Audio callback, controls, transport, pads
+│   ├── ResonatorBank.h           # The 7 resonant filter voices
+│   ├── FrequencyDistribution.h   # S30 frequency presets
+│   ├── Character.h               # S36 modulation distribution
+│   ├── Crush.h                   # Bit and sample-rate reduction
+│   ├── DecayDistribution.h       # Per-step decay variation
+│   ├── Sequencer.h               # 7 polymetric step sequencers
+│   ├── TriggerDelay.h            # S33/S34 trigger repeats
+│   └── Transport.h               # Stop / play / record states
+├── touch/                        # Synthux Touch hardware drivers
+│   ├── touch.h                   # Single-include header
+│   ├── pads.h / pads.cpp         # MPR121 12-pad capacitive driver
+│   ├── knobs.h / knobs.cpp       # 8-channel analog input wrapper
+│   ├── switches.h / switches.cpp # Dual 3-position toggle switches
+│   ├── mvalue.h                  # Soft takeover utility
+│   ├── latch.h                   # Latch manager
+│   └── log.h                     # Serial debug logger
+└── lib/                          # Submodules (libDaisy & DaisySP)
+```
 
-With nothing plugged into the input, Mix (S31) lowers the internal volume.
+To build and flash (hold BOOT, press RESET, release BOOT to enter DFU mode first):
 
-### Sequencing and rhythm
+```bash
+make -j4
+make program-dfu
+```
 
-| Control | Function |
-| --- | --- |
-| S33: Trig repeat | Density of trigger repeats within the delay time, 1 to 8. |
-| S34: Trig delay | Delay time for trigger repeats, synced to the tempo from 1/32 to 1/4. Off at CCW. |
-| S35: Length | Step length of all seven sequencers, 1 to 16 steps. |
-| S37: Tilt (right fader) | Spread of step lengths across the voices, for instant polymetric rhythms. |
+---
 
-### Switches
+## 5. License
 
-| Switch | Up | Center | Down |
-| --- | --- | --- | --- |
-| S09/S10: transport | Record (non-destructive overdub) | Play | Stop |
-| S07/S08: performance mode | Hold pads to unmute voices | No effect | Hold pads to mute voices |
-
-### Pads
-
-| Pad | Function |
-| --- | --- |
-| P00: Clear | Hold and touch a voice pad to erase its rhythm. |
-| P01: Reset | Hold 2 s to reset the instrument. |
-| P02: Shift | Not assigned yet. Ideas for a shift function are welcome. |
-| P03 to P09: Voices | The seven filter voices. |
-| P10: Click | Click track on or off, to help recording. |
-| P11: Tap tempo | Sets the tempo, 40 to 240 BPM. The LED shows the tempo. |
+MIT

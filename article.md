@@ -60,7 +60,7 @@ https://www.youtube.com/watch?v=HYf-jqImdlk
 
 A (weird) polyphonic drone synthesizer with a set of constraints that are meant to be broken.
 
-- **Firmware:** [Direct Download (`lapses.bin`)](https://github.com/Oran2009/lapses/raw/main/lapses.bin) · [GitHub](https://github.com/Oran2009/lapses)
+- **Firmware:** [Direct Download (`lapses.bin`)](https://github.com/Oran2009/lapses/releases/latest/download/lapses.bin) · [All Releases](https://github.com/Oran2009/lapses/releases) · [GitHub](https://github.com/Oran2009/lapses)
 - **Manual & Faceplate:** [Manual (PDF)](https://github.com/Synthux-Academy/residency-2026/raw/main/lapses/lapses-manual.pdf) · [Panel Layout (PNG)](https://github.com/Oran2009/lapses/blob/main/manual.png)
 - **Discord:** [Discord Thread](https://discord.com/channels/802197755442626590/1578493417737031791)
 - **Video:** [Watch on YouTube](https://www.youtube.com/watch?v=dmhZW_1tfH4)
@@ -103,8 +103,8 @@ A little looper full of tape textures and noises.
 
 Touch Tape is a digital looper device that aims to give your music loops a distinct vintage tape character. It also behaves as a little tape machine from the past. It is inspired by the techniques and tricks that were possible with the old tape machines and the absolutely stunning "The Disintegration Loops" by William Basinski.
 
-- **Firmware:** [Direct Download (`touch_tape_v0.9.3.bin`)](https://github.com/Synthux-Academy/residency-2026/raw/main/touchtape/touch_tape_v0.9.3.bin)
-- **Manual:** [Manual & Controls](https://github.com/Synthux-Academy/residency-2026/blob/main/touchtape/touchtape_notion.md)
+- **Firmware:** [Direct Download (`touch_tape_v0.9.4.bin`)](https://github.com/NikitaLoginov/touch_tape/releases/download/v0.9.4/touch_tape_v0.9.4.bin) · [All Releases](https://github.com/NikitaLoginov/touch_tape/releases) · [GitHub](https://github.com/NikitaLoginov/touch_tape)
+- **Manual:** [Manual & Controls (GitHub README)](https://github.com/NikitaLoginov/touch_tape#readme)
 - **Discord:** [Discord Thread](https://discord.com/channels/802197755442626590/1575535209711935588)
 - **Video:** [Watch on YouTube](https://www.youtube.com/watch?v=c0tNPKdhc3A)
 
@@ -126,10 +126,11 @@ https://www.youtube.com/watch?v=DTg8Pl2peVQ
 
 ## Touch PING · Hudson Kwantes
 
-A filter bank designed for experimental percussion, polymetric rhythms and fun spectral processing.
+A filter bank designed for experimental percussion, polymetric rhythms and spectral processing. Seven resonant filter voices are pinged by an internal sequencer, by the voice pads, or gated against external audio.
 
-- **Firmware:** [Direct Download (`touch_ping_v1.bin`)](https://github.com/Synthux-Academy/residency-2026/raw/main/touch-ping/touch_ping_v1.bin)
-- **Manual & Faceplate:** [Manual & Faceplate (PDF)](https://github.com/Synthux-Academy/residency-2026/raw/main/touch-ping/TOUCH_PING_MANUAL.pdf)
+- **Firmware:** [Direct Download (`touchping.bin`)](https://github.com/hudsonkwantes/TouchPing/releases/latest/download/touchping.bin) · [All Releases](https://github.com/hudsonkwantes/TouchPing/releases) · [GitHub](https://github.com/hudsonkwantes/TouchPing)
+- **Manual & Faceplate:** [Controls (GitHub README)](https://github.com/hudsonkwantes/TouchPing#readme) · [Manual & Faceplate (PDF)](https://github.com/Synthux-Academy/residency-2026/raw/main/touch-ping/TOUCH_PING_MANUAL.pdf)
+- **Discord:** [Discord Thread](https://discord.com/channels/802197755442626590/1579557101456461924)
 - **Video:** [Watch on YouTube](https://youtu.be/0TXS0SkmjlY)
 
 https://youtu.be/0TXS0SkmjlY

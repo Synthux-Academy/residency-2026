@@ -22,12 +22,12 @@
 | :--- | :--- | :--- | :--- | :---: |
 | **Clessidra** | Francesco Di Maggio | [GitHub](https://github.com/francesco-di-maggio/clessidra) · [Latest Releases](https://github.com/francesco-di-maggio/clessidra/releases) · [Website & Live Playable Demo](https://francescodimaggio.nl/clessidra/) | [`clessidra/`](./clessidra/) | MIT |
 | **TouchBends** | Vincent Maurer | [GitHub](https://github.com/vincentltm/TouchBends/) · [Latest Releases](https://github.com/vincentltm/TouchBends/releases) | [`touchbends/`](./touchbends/) | MIT |
-| **Lapses** | Ben Hoang | [GitHub](https://github.com/Oran2009/lapses) | [`lapses/`](./lapses/) | *Unspecified* |
+| **Lapses** | Ben Hoang | [GitHub](https://github.com/Oran2009/lapses) · [Latest Releases](https://github.com/Oran2009/lapses/releases) | [`lapses/`](./lapses/) | MIT |
 | **Nuut** | Daniela Bevilacqua (Elaviolet) | [GitHub](https://github.com/elaviolet/nuut) · [Latest Releases](https://github.com/elaviolet/nuut/releases) · [Website & Live Playable Demo](https://ametistawaves.com/nuut) | [`nuut/`](./nuut/) | MIT *(+LGPL DaisySP)* |
 | **Glór na Sí: Voice of the Mound** | Joe Holland (SquareWave Studio) | [GitHub](https://github.com/squarewave-studio/glor-na-si) · [Latest Releases](https://github.com/squarewave-studio/glor-na-si/releases) · [Browser Demo & Guided Tour](https://squarewave-studio.github.io/glor-na-si/) | [`glor-na-si/`](./glor-na-si/) | MIT |
-| **TouchTape** | Mykyta Loginov | *(Hosted in this repository)* | [`touchtape/`](./touchtape/) | *Unspecified* |
+| **TouchTape** | Mykyta Loginov | [GitHub](https://github.com/NikitaLoginov/touch_tape) · [Latest Releases](https://github.com/NikitaLoginov/touch_tape/releases) | [`touchtape/`](./touchtape/) | MIT |
 | **Ceres** | Chris Ades (Volt Arcana) | [GitHub](https://github.com/chrisades/Ceres) · [Latest Releases](https://github.com/chrisades/Ceres/releases) | [`ceres/`](./ceres/) | GPL-3.0 |
-| **Touch PING** | Hudson Kwantes | *(Hosted in this repository)* | [`touch-ping/`](./touch-ping/) | *Unspecified* |
+| **Touch PING** | Hudson Kwantes | [GitHub](https://github.com/hudsonkwantes/TouchPing) · [Latest Releases](https://github.com/hudsonkwantes/TouchPing/releases) | [`touch-ping/`](./touch-ping/) | MIT |
 
 ---
 
